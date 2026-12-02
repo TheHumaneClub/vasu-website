@@ -1,65 +1,76 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Less editing. More creating. The principles behind Vasu: automate repetitive cleanup, keep every change visible and make the next video take less work.">
-  <title>Less editing. More creating. — Vasu Manifesto</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="application.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/logos/logo.png" />
+  <link rel="apple-touch-icon" href="/logos/logo.png" />
+  <title>Manifesto — Vasu</title>
+  <meta name="description" content="The Vasu Manifesto: Show Vasu. Repeat. Vasu learns. Vasu automates. Calm, respectful video tools where the creator always stays in control." />
+  <link rel="canonical" href="https://vasu.app/manifesto" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Manifesto — Vasu" />
+  <meta property="og:description" content="Why we believe video editing should feel as calm as reading a page, and why the creator always has the final word." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Vasu Manifesto",
+    "description": "Show Vasu. Repeat. Vasu learns. Vasu automates. Our beliefs on humane, creator-led video editing.",
+    "url": "https://vasu.app/manifesto"
+  }
+  </script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <!-- Shared header fallback: keep synchronized with _header.html. -->
-  <div data-shared-header>
-    <header class="site-header">
-      <div class="site-header-inner">
-        <a class="brand" href="index.html" aria-label="Vasu home"><img src="assets/vasu-mark.png" width="36" height="36" alt=""><span>Vasu</span></a>
-        <nav aria-label="Main"><a href="manifesto.html" aria-current="page">Why Vasu</a></nav>
-      </div>
+  <div class="vasu-stage">
+    <header class="vasu-floating-nav">
+      <a class="vasu-brand" href="/index.html"><img class="vasu-brand-logo" src="/logos/logo.png" alt="" width="34" height="34" /><span>Vasu</span></a>
+      <nav class="vasu-nav" aria-label="Primary">
+        <a class="vasu-nav-link" href="/index.html"><kbd class="vasu-nav-keycap">1</kbd><span>Home</span></a>
+        <a class="vasu-nav-link" href="/features.html"><kbd class="vasu-nav-keycap">2</kbd><span>Features</span></a>
+        <a class="vasu-nav-link" href="/why-us.html"><kbd class="vasu-nav-keycap">3</kbd><span>Why us</span></a>
+        <a class="vasu-nav-link is-active" href="/manifesto.html"><kbd class="vasu-nav-keycap">4</kbd><span>Manifesto</span></a>
+        <a class="vasu-nav-link" href="/download.html"><kbd class="vasu-nav-keycap">5</kbd><span>Download</span></a>
+      </nav>
     </header>
+
+    <section class="vasu-hero-outside">
+      <h1 class="vasu-page-title">Show Vasu. Repeat. Vasu learns. Vasu automates.</h1>
+      <p class="vasu-lead">Editing a conversation should feel as natural as editing a letter — not like flying a cockpit.</p>
+    </section>
+
+    <main class="vasu-pricing-stack vasu-essay">
+      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
+
+      <section class="vasu-paper-card">
+        <h3>1. Good enough, fast, and reliable beats complicated</h3>
+        <p style="margin-bottom: 0;">Most creators do not need a thousand buttons. They need a tool that opens fast, behaves the same way every day, and helps them publish with pride.</p>
+      </section>
+
+      <section class="vasu-paper-card">
+        <h3>2. The creator always reviews before anything ships</h3>
+        <p style="margin-bottom: 0;">Automation should prepare the table, never serve without asking. Vasu suggests cuts and fixes clearly, and waits for your approval before anything enters your final edit.</p>
+      </section>
+
+      <section class="vasu-paper-card">
+        <h3>3. Every episode should take less time than the last</h3>
+        <p style="margin-bottom: 0;">Good tools remember your taste. When you show Vasu what you keep and what you trim, your next episode of the same kind should take fewer steps and less energy.</p>
+      </section>
+
+      <section class="vasu-paper-card">
+        <h3>4. Your recordings belong to you</h3>
+        <p style="margin-bottom: 0;">Your source video stays on your Mac and is never rewritten. Every edit is reversible, so you can experiment freely without fear of losing a single moment.</p>
+      </section>
+
+      <section class="vasu-paper-card">
+        <h3>5. Built for English and Indic voices from day one</h3>
+        <p style="margin-bottom: 0;">Great conversations happen across languages. Vasu treats English and Indic speech as first-class citizens — never an afterthought.</p>
+      </section>
+    </main>
   </div>
-  <main id="main">
-    <article aria-labelledby="page-title">
-      <header>
-        <h1 id="page-title">Less editing. More creating.</h1>
-        <p>Making good enough videos shouldn’t require hiring an editor or learning an editing suite.</p>
-      </header>
-      <div class="manifesto-sections">
-        <section id="principle-story" aria-labelledby="story">
-          <h4 id="story">Automate the drudgery.</h4>
-          <p id="principle-start"><span id="manifesto-start">Spend your time on what you want to say. Let Vasu help with the repetitive A-roll cleanup. The final cut is yours to review.</span></p>
-        </section>
-        <section id="principle-hardware" aria-labelledby="hardware">
-          <h4 id="hardware">No token anxiety. No chat fatigue.</h4>
-          <p id="principle-tokens"><span id="tokens">
-            Traditional software does most of the work on "your" Apple Silicon. Vasu relies on LLM for the hard stuff using your $20 ChatGPT subscription instead of APIs.
-          </span></p>
-        </section>
-        <section id="principle-cuts" aria-labelledby="cuts">
-          <h4 id="cuts">Every change, in plain sight.</h4>
-          <p>Your original recording stays intact. Edits stay separate, so you can inspect what changed. Failed steps preserve completed work and leave a clear next step.</span></p>
-        </section>
-        <section id="principle-handoff" aria-labelledby="handoff">
-          <h4 id="handoff">Take your cut further.</h4>
-          <p>Start in Vasu. Get a first-cut cleanup. Then finish in your professional editing tools like Adobe Premiere Pro or DaVinci Resolve.</p>
-        </section>
-        <section id="principle-recipes" aria-labelledby="recipes">
-          <h4 id="recipes">The next video should take less work.</h4>
-          <p id="principle-judgement"><span id="judgement">
-            We’re building One-click Enhance to learn from the pauses you keep and suggestions you reject. Your choices should make the next cut faster to edit and review. Success means less time reaching a cut you trust, including the time spent checking it.
-          
-          </span></p>
-          <p class="coming-soon-wrap"><span class="coming-soon">Coming soon</span></p>
-        </section>
-      </div>
-      <footer class="page-dates">
-        <hr>
-        <!-- Maintenance: preserve Published At; refresh Updated At on every content update. -->
-        <p class="meta">Published At: <time datetime="2026-11-16T05:37:13+05:30">16 November 2026, 05:37:13 IST</time><br>
-        Updated At: <time datetime="2026-11-16T10:55:58+05:30">16 November 2026, 10:55:58 IST</time></p>
-      </footer>
-    </article>
-  </main>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
