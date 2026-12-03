@@ -1005,7 +1005,7 @@ html, body {
 .vasu-faq-heading {
   width: 100%;
   text-align: center;
-  margin: 0 0 22px !important;
+  margin: 0 0 12px !important;
   padding-top: 0 !important;
   border-top: none !important;
   font-size: 36px !important;
@@ -1013,6 +1013,16 @@ html, body {
   letter-spacing: -0.03em;
   font-weight: 800 !important;
   color: var(--ink);
+}
+
+.vasu-faq-sub {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 22px;
+  text-align: center;
+  font-size: 16.5px;
+  line-height: 1.56;
+  color: var(--muted);
 }
 
 .vasu-faq-card {
@@ -1366,7 +1376,10 @@ html, body {
 }
 
 @media (max-width: 640px) {
-  .vasu-scroll-top {
+  .vasu-float-pill {
+    display: none;
+  }
+  .vasu-floating-actions {
     right: 14px;
     bottom: 18px;
   }
