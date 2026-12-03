@@ -13,7 +13,7 @@
   --keybar: #1E1D1B;
   --on-dark: #FFFEFB;
   --on-dark-muted: #E3DED4;
-  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -38,6 +38,7 @@ html, body {
   width: 100vw;
   height: 100vh;
   z-index: 0;
+  opacity: 0.45;
   pointer-events: none;
 }
 
@@ -61,17 +62,14 @@ html, body {
   width: 100%;
   max-width: 740px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
   gap: 16px;
-  padding: 10px 18px;
-  margin-bottom: 36px;
-  border-radius: 999px;
-  background: rgba(255, 254, 251, 0.84);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 254, 251, 0.85);
-  box-shadow: 0 2px 14px rgba(30, 29, 27, 0.08);
+  padding: 8px 0 4px;
+  margin-bottom: 32px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 .vasu-hero-outside {
@@ -80,7 +78,7 @@ html, body {
   text-align: left;
   padding: 36px 36px 34px;
   margin-bottom: 14px;
-  background: rgba(255, 252, 244, 0.78);
+  background: #FFFFFF;
   backdrop-filter: blur(22px) saturate(1.45);
   -webkit-backdrop-filter: blur(22px) saturate(1.45);
   border: 1px solid rgba(255, 255, 255, 0.65);
@@ -111,6 +109,47 @@ html, body {
   line-height: 1.62;
   margin: 0 0 16px;
   color: var(--ink-body);
+}
+
+.vasu-hero-outside-cardless {
+  width: 100%;
+  max-width: 740px;
+  text-align: center;
+  padding: 12px 5% 16px;
+  margin-bottom: 14px;
+}
+
+.vasu-hero-outside-cardless .vasu-hero-pill-row,
+.vasu-hero-outside-cardless .vasu-cta-row {
+  justify-content: center;
+}
+
+.vasu-hero-outside-cardless .vasu-page-title {
+  font-size: 46px;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  margin: 0 0 18px;
+  color: var(--ink);
+  text-shadow: 0 1px 14px rgba(255, 252, 244, 0.72);
+}
+
+.vasu-hero-outside-cardless .vasu-lead {
+  font-size: 21px;
+  line-height: 1.45;
+  margin: 0 auto 14px;
+  max-width: 660px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.vasu-hero-outside-cardless .vasu-hero-sub {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.54;
+  max-width: 660px;
+  margin: 0 auto 16px;
+  color: var(--ink);
 }
 
 .vasu-hero-pill-row {
@@ -180,7 +219,7 @@ html, body {
   width: 100%;
   margin: 0 0 18px;
   text-align: left;
-  background: rgba(255, 252, 244, 0.78);
+  background: #FFFFFF;
   backdrop-filter: blur(22px) saturate(1.45);
   -webkit-backdrop-filter: blur(22px) saturate(1.45);
   border: 1px solid rgba(255, 255, 255, 0.65);
@@ -224,12 +263,12 @@ html, body {
   margin: 0 0 14px !important;
   padding-top: 0 !important;
   border-top: none !important;
-  font-size: 36px !important;
-  line-height: 1.12 !important;
+  font-size: 32px !important;
+  line-height: 1.14 !important;
   letter-spacing: -0.03em;
-  font-weight: 900 !important;
+  font-weight: 800 !important;
   color: var(--ink);
-  text-shadow: 0 1px 14px rgba(255, 252, 244, 0.72);
+  text-shadow: 0 1px 12px rgba(255, 252, 244, 0.72);
 }
 
 .vasu-chapter-head-cardless p {
@@ -253,7 +292,7 @@ html, body {
 
 .vasu-paper-card {
   width: 100%;
-  background: rgba(255, 252, 244, 0.78);
+  background: #FFFFFF;
   backdrop-filter: blur(22px) saturate(1.45);
   -webkit-backdrop-filter: blur(22px) saturate(1.45);
   border: 1px solid rgba(255, 255, 255, 0.65);
@@ -357,7 +396,7 @@ html, body {
 .vasu-sheet {
   width: 100%;
   max-width: 740px;
-  background: rgba(255, 252, 244, 0.78);
+  background: #FFFFFF;
   backdrop-filter: blur(24px) saturate(1.45);
   -webkit-backdrop-filter: blur(24px) saturate(1.45);
   border: 1px solid rgba(255, 255, 255, 0.65);
@@ -392,11 +431,17 @@ html, body {
 }
 
 .vasu-brand-logo {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
+  width: 76px;
+  height: 76px;
+  border-radius: 18px;
   object-fit: cover;
   display: block;
+  box-shadow: 0 10px 28px rgba(30, 29, 27, 0.14), 0 2px 6px rgba(30, 29, 27, 0.08);
+  transition: transform 0.14s ease;
+}
+
+.vasu-brand:hover .vasu-brand-logo {
+  transform: translateY(-2px);
 }
 
 .vasu-home-logo-wrap {
@@ -419,7 +464,9 @@ html, body {
 .vasu-nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
 }
 
 .vasu-nav-link {
@@ -427,12 +474,30 @@ html, body {
   align-items: center;
   gap: 6px;
   text-decoration: none;
-  color: var(--muted);
-  font-size: 13.5px;
+  color: var(--ink);
+  font-size: 14.5px;
   font-weight: 600;
-  padding: 6px 10px;
+  padding: 5px 8px;
   border-radius: 6px;
   transition: background 0.12s ease, color 0.12s ease;
+}
+
+.vasu-nav-link span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(30, 29, 27, 0.35);
+}
+
+.vasu-nav-link:hover span,
+.vasu-nav-link.is-active span {
+  text-decoration-color: var(--brand);
+  color: var(--ink);
+}
+
+.vasu-nav-link:hover,
+.vasu-nav-link.is-active {
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.72);
 }
 
 .vasu-nav-keycap {
@@ -785,11 +850,18 @@ html, body {
   border-bottom-color: rgba(255, 254, 251, 0.35);
 }
 
-.vasu-scroll-top {
+.vasu-floating-actions {
   position: fixed;
   right: 22px;
-  bottom: 54px;
+  bottom: 22px;
   z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vasu-float-pill,
+.vasu-scroll-top {
   appearance: none;
   border: 1.5px solid rgba(30, 29, 27, 0.18);
   background: rgba(255, 254, 251, 0.96);
@@ -801,21 +873,274 @@ html, body {
   border-radius: 999px;
   box-shadow: 0 4px 16px rgba(30, 29, 27, 0.14);
   cursor: pointer;
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(8px);
   transition: opacity 0.16s ease, transform 0.16s ease, background 0.12s ease;
 }
 
-.vasu-scroll-top.is-visible {
-  opacity: 1;
-  pointer-events: auto;
-  transform: translateY(0);
+.vasu-scroll-top {
+  display: none;
 }
 
+.vasu-scroll-top.is-visible {
+  display: inline-flex;
+  align-items: center;
+}
+
+.vasu-float-pill:hover,
 .vasu-scroll-top:hover {
   background: var(--highlight);
   border-color: var(--ink);
+}
+
+/* Collapsible FAQ accordion (Basecamp style) */
+.vasu-essay .vasu-faq-heading,
+.vasu-faq-heading {
+  width: 100%;
+  text-align: center;
+  margin: 0 0 22px !important;
+  padding-top: 0 !important;
+  border-top: none !important;
+  font-size: 36px !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.03em;
+  font-weight: 800 !important;
+  color: var(--ink);
+}
+
+.vasu-faq-card {
+  padding: 20px 44px;
+}
+
+.vasu-faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.vasu-faq-item {
+  border-bottom: 1px solid rgba(30, 29, 27, 0.09);
+}
+
+.vasu-faq-item:last-child {
+  border-bottom: none;
+}
+
+.vasu-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  user-select: none;
+}
+
+.vasu-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.vasu-faq-item summary::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  transform: rotate(-45deg);
+  flex-shrink: 0;
+  margin-left: 2px;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.vasu-faq-item[open] summary::before {
+  transform: rotate(45deg);
+  border-color: var(--brand);
+}
+
+.vasu-faq-body {
+  padding: 2px 0 26px 26px;
+}
+
+.vasu-faq-body p {
+  margin: 0 0 16px;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.vasu-faq-body h4 {
+  margin: 24px 0 12px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(30, 29, 27, 0.08);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.vasu-faq-body h4:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.vasu-faq-body .vasu-checklist {
+  margin-bottom: 4px;
+  gap: 10px;
+}
+
+.vasu-faq-body .vasu-checklist li {
+  font-size: 15px;
+  line-height: 1.58;
+  color: var(--ink-body);
+}
+
+.vasu-faq-body .vasu-checklist li strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Big AI-animated Download CTA */
+.vasu-download-cta-wrap {
+  width: 100%;
+  max-width: 740px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  margin: 8px 0 4px;
+}
+
+.vasu-download-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 38px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  background: linear-gradient(115deg, #C03018 0%, #E05324 28%, #8B35C9 52%, #D9421E 76%, #C03018 100%);
+  background-size: 260% 260%;
+  animation: vasu-ai-flow 5.5s ease-in-out infinite;
+  box-shadow: 0 10px 28px rgba(192, 48, 24, 0.28), 0 2px 6px rgba(30, 29, 27, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  overflow: hidden;
+}
+
+.vasu-download-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.24) 50%, transparent 75%);
+  transform: translateX(-120%);
+  animation: vasu-ai-sheen 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.vasu-download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(192, 48, 24, 0.34), 0 4px 10px rgba(30, 29, 27, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.36);
+}
+
+.vasu-download-btn:active {
+  transform: translateY(0);
+}
+
+.vasu-download-note {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+@keyframes vasu-ai-flow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes vasu-ai-sheen {
+  0%, 55% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vasu-download-btn,
+  .vasu-download-btn::after {
+    animation: none;
+  }
+}
+
+/* Wide breakout 3x2 Basecamp-style highlight grid for "Easy on the wallet" */
+.vasu-wallet-grid {
+  width: min(1080px, calc(100vw - 40px));
+  align-self: center;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px 40px;
+  margin: 8px 0 12px;
+  padding: 8px 4px;
+}
+
+.vasu-wallet-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.vasu-wallet-quote {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.58;
+  color: var(--ink-body);
+}
+
+.vasu-wallet-lead {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.vasu-wallet-mark {
+  background: #FFFFFF;
+  color: var(--ink);
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.vasu-wallet-label {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .vasu-wallet-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vasu-wallet-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }
 
 /* Embedded Humane Club media (images, videos, client logos, member cards) */

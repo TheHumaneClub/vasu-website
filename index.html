@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,68 +32,244 @@
 <body>
   <div class="vasu-stage">
     <header class="vasu-floating-nav">
-      <a class="vasu-brand" href="/index.html"><img class="vasu-brand-logo" src="/logos/logo.png" alt="" width="34" height="34" /><span>Vasu</span></a>
-      <nav class="vasu-nav" aria-label="Primary">
-        <a class="vasu-nav-link is-active" href="/index.html"><kbd class="vasu-nav-keycap">1</kbd><span>Home</span></a>
-        <a class="vasu-nav-link" href="/features.html"><kbd class="vasu-nav-keycap">2</kbd><span>Features</span></a>
-        <a class="vasu-nav-link" href="/why-us.html"><kbd class="vasu-nav-keycap">3</kbd><span>Why us</span></a>
-        <a class="vasu-nav-link" href="/manifesto.html"><kbd class="vasu-nav-keycap">4</kbd><span>Manifesto</span></a>
-        <a class="vasu-nav-link" href="/download.html"><kbd class="vasu-nav-keycap">5</kbd><span>Download</span></a>
-      </nav>
+      <a class="vasu-brand" href="/index.html" aria-label="Vasu Home"><img class="vasu-brand-logo" src="/logos/logo.png" alt="Vasu" width="76" height="76" /></a>
     </header>
-
-    <div class="vasu-home-logo-wrap">
-      <img class="vasu-home-logo" src="/logos/logo.png" alt="Vasu" width="104" height="104" />
-    </div>
-
-    <section class="vasu-hero-outside">
-      <h1 class="vasu-page-title">Edit video like a document.</h1>
-      <p class="vasu-lead">Show Vasu. Repeat. Vasu learns. Vasu automates.</p>
+<section class="vasu-hero-outside-cardless">
+      <h1 class="vasu-page-title">Video Editor for Writers</h1>
       <p class="vasu-hero-sub">
-        If you record podcasts, interviews, tutorials, or talking-head videos, <span class="vasu-highlight">you shouldn't have to learn a complicated timeline</span> just to remove filler words, long pauses, and bad takes.
+        Only you know your argument. Shape the first cut in minutes, then publish or hand it to your video editor. Ideal for podcasts, interviews, talking heads, and meetings.
       </p>
-      <div class="vasu-cta-row" style="margin-bottom: 0;">
-        <a class="vasu-btn-primary" href="/download.html"><span>Download Vasu for Mac</span><kbd class="vasu-keycap vasu-keycap-on-dark">5</kbd></a>
-      </div>
     </section>
+
+    <div class="vasu-download-cta-wrap" id="download">
+      <a class="vasu-download-btn" href="#download"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
+      <p class="vasu-download-note">Exclusively for Apple Silicon and macOS 14 or later</p>
+    </div>
 
     <main class="vasu-pricing-stack vasu-essay">
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
+<section class="vasu-hero-outside-cardless">
+      <p class="vasu-hero-sub">
+        Drop your recording. Vasu transcribes in English and Indic languages with accurate speaker separation. Vasu predicts cuts.
+      </p>
+    </section>
+    <section class="vasu-paper-card">
+        <h3>Reject a suggested cut. Or make your own.</h3>
+        <p>Every edit is inspectable and reversible.
+          Automation should prepare the table, never serve without asking. Vasu suggests cuts and fixes clearly, and waits for your approval before anything enters your final edit.
+        </p>
+      </section>
       <section class="vasu-paper-card">
-        <h3>Read the words. The video follows.</h3>
-        <p>Traditional video editors were built for movies — dozens of tracks, razor tools, keyframes, and cryptic export dialogs. Vasu turns your recording into a clean, readable page grouped by speaker.</p>
-        <div class="vasu-demo-box" style="margin: 12px 0 0;" aria-label="Interactive Read and Cut preview">
-          <div class="vasu-demo-header">
-            <span class="vasu-eyebrow">TRY READ &amp; CUT RIGHT HERE</span>
-            <span class="vasu-demo-status" data-vasu-cut-status>Click the red phrase to plan a reversible cut</span>
-          </div>
-          <div class="vasu-speaker">SPEAKER 1</div>
-          <p class="vasu-transcript-line">
-            When you edit a podcast or tutorial,
-            <button type="button" class="vasu-word-cuttable" data-vasu-cut-toggle aria-pressed="false">um, you know, basically </button>
-            you just read the words and <span class="vasu-word-blue">the video follows quietly</span>.
-          </p>
+        <h3>Fix spellings so your captions come out right.</h3>
+      </section>
+      <section class="vasu-paper-card">
+        <h3>Name speakers. Allocate parts to specific speakers. Or just ignore this step.</h3>
+      </section>
+      <section class="vasu-paper-card">
+        <h3>Inspect. Select a text and play it.</h3>
+      </section>
+      <section class="vasu-paper-card">
+        <h3>Apply your edits.</h3>
+      </section>
+      <section class="vasu-paper-card">
+        <h3>Faster. Next Time.</h3>
+        <p>Gets faster every week: Show Vasu how you edit once; each new video takes fewer steps.Show Vasu. Repeat. Vasu learns. Vasu automates. Every episode should take less time than the last. Good tools remember your taste. When you show Vasu what you keep and what you trim, your next episode of the same kind should take fewer steps and less energy.</p>
+      </section>
+      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
+
+      <h2 class="vasu-faq-heading" id="easy-on-the-wallet">Built in 🇮🇳 for real footage, not demos on 𝕏</h2>
+      <div class="vasu-wallet-grid">
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">Cloud video editors sound great on 𝕏 until you work with real footage.<br/><br/>Projects run into GBs. India is both bandwidth and GPU constrained. <mark class="vasu-wallet-mark">Use the compute you already own.</mark></p>
+        </div>
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">Hasn't Claude and ChatGPT has solved video editing entirely?<br/><br/>You'll run out of your credits very fast if you use LLM for every minor edit. <mark class="vasu-wallet-mark">Spend on tokens only when intelligence is required.</mark></p>
+        </div>
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">Autonomous loops look great in demos, right up until the bill lands.<br/><br/><mark class="vasu-wallet-mark">Clear per-job cost and token accounting</mark> with bounded requests and safe retries so nothing runs away with your spend.</p>
+        </div>
+      </div>
+
+      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
+
+      <h2 class="vasu-faq-heading" id="why-us">A checklist your video editors will agree to</h2>
+      <section class="vasu-paper-card vasu-faq-card">
+        <div class="vasu-faq-list">
+          <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-audio">
+            <summary>Broadcast-grade audio cleanup</summary>
+            <div class="vasu-faq-body">
+              <h4>On import</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Loudness Radar &amp; Timeline Curve:</strong> Measures perceived loudness across dialogue and music on import, with an optional LUFS loudness curve overlay on the voice waveform in Settings.</li>
+                <li><strong>Stem Separation:</strong> Separates dialogue and background music.</li>
+                <li><strong>Voice Activity Detection:</strong> Distinguishes English and Indic speech from music and ambient sounds.</li>
+              </ul>
+
+              <h4>Automatically detected and corrected</h4>
+              <ul class="vasu-checklist">
+                <li><strong>DeHummer:</strong> Removes electrical hum introduced by lighting, power and equipment.</li>
+                <li><strong>Hard Limiter:</strong> Controls sudden amplitude peaks caused by laughter, clapping or shouting.</li>
+                <li><strong>Fill Left / Fill Right:</strong> Corrects single-channel microphone recordings.</li>
+                <li><strong>Highpass Filter:</strong> Attenuates low-frequency rumble, wind noise and surface vibrations.</li>
+                <li><strong>Automatic Click Remover:</strong> Reduces distracting mouth clicks and lip-smacking sounds.</li>
+              </ul>
+
+              <h4>Automatically detected. Corrected with your approval.</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Audio Gain:</strong> Corrects dialogue passages with insufficient recording levels.</li>
+                <li><strong>Speaker Identification &amp; Auto-Match:</strong> Balances loudness across individual speakers.</li>
+                <li><strong>Auto-Ducking:</strong> Attenuates background music during dialogue and restores it during gaps.</li>
+                <li><strong>Exponential Fade:</strong> Creates smooth music fade-outs.</li>
+                <li><strong>Channel Imbalance &amp; Phase Cancellation:</strong> Corrects without compromising mono playback.</li>
+                <li><strong>DeEsser:</strong> Attenuates excessive sibilance without compromising dialogue clarity.</li>
+                <li><strong>Plosive Repair:</strong> Reduces microphone pops from plosive consonants.</li>
+              </ul>
+
+              <h4>After making your cuts</h4>
+              <p>Removing words is easy. Making edited speech sound like it was recorded that way requires considerably more attention.</p>
+              <ul class="vasu-checklist">
+                <li><strong>Audio Edit-Point Refinement:</strong> Places cut boundaries within natural gaps in speech.</li>
+                <li><strong>Crossfade:</strong> Smooths audio transitions to reduce clicks, pops and abrupt level changes.</li>
+                <li><strong>Pause Preservation:</strong> Retains natural breathing room and conversational pacing.</li>
+              </ul>
+
+              <h4>Manual corrections</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Censorship Bleep:</strong> Replaces selected dialogue with a bleep.</li>
+                <li><strong>Speaker Name:</strong> Corrects speaker identification and attribution throughout the transcript.</li>
+              </ul>
+
+              <h4>On export</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Per-Preset Loudness Normalization:</strong> Automatically matches each export preset (-14 LUFS for YouTube and Social, -16 LUFS for Quick Share and podcasts, untouched for Full-Quality masters).</li>
+                <li><strong>Broadcast Loudness:</strong> Optionally locks every export to EBU R128 (-23 LUFS) or ATSC A/85 (-24 LKFS).</li>
+                <li><strong>Multitrack Audio Export:</strong> Delivers separate 48 kHz / 24-bit WAV dialogue and M&amp;E stems for mixing.</li>
+                <li><strong>Pull-Up / Pull-Down:</strong> Maintains synchronization during 23.976 and 24 fps conversions.</li>
+                <li><strong>Automatic Speaker Labels:</strong> Prefixes speaker names on multi-speaker recordings and omits them on solo recordings across SRT, VTT, TTML and embedded captions.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="vasu-faq-item" name="vasu-editor-faq"  id="why-us-video">
+            <summary>Frame-accurate sync, 10-bit HDR color, ProRes 422 HQ masters</summary>
+            <div class="vasu-faq-body">
+              <h4>On import</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Media Validation:</strong> Catches malformed or damaged media on import.</li>
+              </ul>
+
+              <h4>Automatically detected and corrected</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Preserve Audio Sync:</strong> Fixes variable-frame-rate phone and screen recordings.</li>
+              </ul>
+
+              <h4>Automatically detected. Corrected with your approval.</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Flash Frame Detection:</strong> Identifies unintended frames around edit points.</li>
+                <li><strong>Black Frame Detection:</strong> Identifies unintended black frames in recordings.</li>
+                <li><strong>Jump Cut Correction:</strong> Suggests a subtle 115% scale adjustment without overriding zooms.</li>
+              </ul>
+
+              <h4>On export</h4>
+              <ul class="vasu-checklist">
+                <li><strong>HDR10 &amp; HLG:</strong> Preserves 10-bit HDR footage and dynamic range on YouTube / Web and Full-Quality Video exports.</li>
+                <li><strong>Auto Tone Map Media:</strong> Automatically converts HDR footage cleanly to Rec.709 SDR on Quick Share and Social exports for universal playback.</li>
+                <li><strong>Broadcast Video Levels:</strong> Clamps brightness to broadcast-safe 16–235 legal range for television delivery.</li>
+                <li><strong>Color Management:</strong> Keeps color spaces consistent across color-managed apps.</li>
+                <li><strong>Auto-Crop Black Bars:</strong> Detects and trims empty letterbox or pillarbox borders around screen recordings and letterboxed footage.</li>
+                <li><strong>Target File-Size Export:</strong> Keeps Quick Share exports under a chosen size limit (10, 25, 50, 100 MB, or custom) for Slack, WhatsApp and email.</li>
+                <li><strong>Apple ProRes 422 HQ:</strong> Exports 10-bit 4:2:2 mezzanine masters for finishing.</li>
+                <li><strong>Match Source &amp; Export Presets:</strong> Simplifies resolution, frame-rate and encoding settings into one-click presets.</li>
+                <li><strong>Hardware Encoding:</strong> Uses Apple Silicon media engines and validates exports.</li>
+                <li><strong>Embedded &amp; Standalone Captions:</strong> Embeds soft captions and chapter markers automatically in MP4/MOV exports alongside frame-aligned SRT, VTT and TTML files.</li>
+                <li><strong>Timecode Overlay:</strong> Burns in sequence timecodes for precise review feedback.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="vasu-faq-item" name="vasu-editor-faq"  id="why-us-handover">
+            <summary>An editable handover to your video editor, never a flattened MP4</summary>
+            <div class="vasu-faq-body">
+              <h4>Prepare the rough cut</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Text-Based Editing, Ripple Delete &amp; Snap in Timeline:</strong> Cut by transcript with automatic word-boundary snapping.</li>
+                <li><strong>One-click Enhance:</strong> Automates routine dialogue, audio and video corrections.</li>
+                <li><strong>Technical Quality Control:</strong> Catches recording defects before creative editing begins.</li>
+                <li><strong>Non-Destructive Editing:</strong> Preserves source recordings with fully reversible edits.</li>
+              </ul>
+
+              <h4>Hand over an editable sequence. Not just an MP4.</h4>
+              <p>Your editor shouldn't have to reconstruct a flattened video to make further changes.</p>
+              <ul class="vasu-checklist">
+                <li><strong>Premiere Pro XML &amp; FCPXML:</strong> Transfers sequences to Premiere Pro, Final Cut Pro and DaVinci Resolve.</li>
+                <li><strong>OpenTimelineIO (OTIO) &amp; CMX 3600 EDL:</strong> Supports standardized timeline interchange.</li>
+                <li><strong>Source Timecode:</strong> Maintains exact references to original recordings.</li>
+                <li><strong>Clip Handles:</strong> Preserves configurable surrounding footage (0.5s to 3s) at edit points for refinement.</li>
+                <li><strong>Markers &amp; CSV Cue Sheets:</strong> Passes timecoded speaker changes, open suggestions and music cue sheets to your team.</li>
+                <li><strong>Configured Once, One-Click Handover:</strong> Set your preferred editing app, handle length, subtitle format and marker rules once in Settings for one-click timeline export.</li>
+              </ul>
+
+              <h4>Deliver assets your specialists can work with</h4>
+              <ul class="vasu-checklist">
+                <li>Apple ProRes 422 HQ masters for color grading and finishing.</li>
+                <li>Separate audio stems for sound design and mixing.</li>
+                <li>Frame-aligned captions for publishing and localization.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="vasu-faq-item" name="vasu-editor-faq"  id="why-us-app">
+            <summary>Rock-solid desktop app reliability</summary>
+            <div class="vasu-faq-body">
+              <h4>Playback and timeline performance</h4>
+              <ul class="vasu-checklist">
+                <li><strong>4K Long-GOP Scrubbing:</strong> Adaptive playback with frame-accurate positioning.</li>
+                <li><strong>J / K / L Shuttle:</strong> Familiar industry-standard playback controls.</li>
+                <li><strong>Pitch-Preserved Playback:</strong> Skips removed passages smoothly in both directions.</li>
+                <li><strong>60fps Timeline Responsiveness:</strong> Fluid navigation, pinch-to-zoom and trackpad haptics.</li>
+                <li><strong>Context-Aware Shortcuts:</strong> Prevents editing commands from firing while typing.</li>
+              </ul>
+
+              <h4>Project integrity and recovery</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Auto Save:</strong> Continuously preserves every editing decision.</li>
+                <li><strong>Project Locking:</strong> Protects project data against conflicting writes.</li>
+                <li><strong>Crash Recovery:</strong> Detects interrupted work and recovers projects safely.</li>
+                <li><strong>Sanitized Diagnostics:</strong> Redacts file paths, credentials and API keys from logs.</li>
+              </ul>
+
+              <h4>Reliable exports</h4>
+              <ul class="vasu-checklist">
+                <li><strong>Pre-Flight &amp; Scratch Disk Checks:</strong> Verifies free storage and target file-size feasibility before starting large exports.</li>
+                <li><strong>Pause &amp; Resume Exports:</strong> Pause an active export mid-encode without losing progress and resume when ready.</li>
+                <li><strong>Background Export:</strong> Keep editing while rendering runs in the background.</li>
+                <li><strong>Export Progress:</strong> Shows live rendering progress and estimated completion time.</li>
+                <li><strong>Sleep Prevention:</strong> Keeps your Mac awake until active exports finish.</li>
+              </ul>
+            </div>
+          </details>
         </div>
       </section>
 
-      <section class="vasu-paper-card">
-        <h3>Why creators switch to Vasu</h3>
-        <ul class="vasu-checklist">
-          <li><strong>You stay in control:</strong> Press A to accept a cut, X to keep the original — nothing ships without your review.</li>
-          <li><strong>Faster every episode:</strong> Each video you review teaches Vasu your pacing and taste.</li>
-          <li><strong>English &amp; Indic dialogue:</strong> Works naturally even when speakers switch languages mid-sentence.</li>
-          <li><strong>Local &amp; reversible:</strong> Your original video never leaves your Mac and is never overwritten.</li>
-        </ul>
-      </section>
+      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
-      <section class="vasu-paper-card">
-        <h3>Who Vasu is built for — and who it isn't</h3>
-        <p><strong>Built for dialogue-heavy video:</strong> podcasts, interviews, YouTube talking heads, tutorials, lectures, and recorded meetings.</p>
-        <p style="margin-bottom: 0;"><strong>Not a color grader or VFX suite:</strong> When your rough cut is reviewed and your audio is clean, publish directly or hand off cleanly to Premiere Pro, DaVinci Resolve, or Final Cut Pro. See <a href="/why-us.html">Why Us</a>.</p>
-      </section>
+      <div class="vasu-download-cta-wrap">
+        <a class="vasu-download-btn" href="#download"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
+        <p class="vasu-download-note">Exclusively for Apple Silicon and macOS 14 or later</p>
+      </div>
+
     </main>
   </div>
   <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
+
+<h3>1. Good enough, fast, and reliable beats complicated</h3>
+<p style="margin-bottom: 0;">Most creators do not need a thousand buttons. They need a tool that opens fast, behaves the same way every day, and helps them publish with pride.</p>
+
+
+Vasu sits between recording and creative post-production. Producers, presenters and subject-matter experts can prepare the rough cut themselves. Professional editors can pick up where they left off.
+
+
+<p>The value of Vasu isn't how many AI features it offers. It's how many hours of repetitive work your production team no longer needs to perform.</p>

@@ -9,71 +9,45 @@ let isNavigating = false;
 
 export function hydrateVasuPage(): void {
   mountAmbientLightCanvas();
-  mountKeybar();
   mountScrollTopButton();
   hydrateTranscriptDemo();
   bindSoftNavigation();
   bindKeyboardNavigation();
 }
 
-function mountKeybar(): void {
-  if (document.querySelector('.vasu-keybar')) return;
+function mountScrollTopButton(): void {
+  if (document.querySelector('.vasu-floating-actions')) return;
 
-  const bar = document.createElement('footer');
-  bar.className = 'vasu-keybar';
-  bar.setAttribute('aria-label', 'Keyboard shortcuts');
+  const wrap = document.createElement('div');
+  wrap.className = 'vasu-floating-actions';
 
-  const quickOpen = document.createElement('span');
-  quickOpen.className = 'vasu-keybar-item';
-  quickOpen.innerHTML = `<kbd class="vasu-keycap">1-9</kbd><span>Quick open any page</span>`;
-  bar.append(quickOpen);
-
-  const lightBtn = document.createElement('button');
-  lightBtn.type = 'button';
-  lightBtn.className = 'vasu-keybar-item vasu-keybar-btn';
-  lightBtn.innerHTML = `<kbd class="vasu-keycap">L</kbd><span>Change look</span>`;
-  lightBtn.addEventListener('click', () => {
+  const lookBtn = document.createElement('button');
+  lookBtn.type = 'button';
+  lookBtn.className = 'vasu-float-pill';
+  lookBtn.setAttribute('aria-label', 'Change look');
+  lookBtn.title = 'Change look (L)';
+  lookBtn.textContent = '🔄';
+  lookBtn.addEventListener('click', () => {
     cycleAmbientDesign();
   });
-  bar.append(lightBtn);
 
-  const playBtn = document.createElement('button');
-  playBtn.type = 'button';
-  playBtn.className = 'vasu-keybar-item vasu-keybar-btn';
-  const playKey = document.createElement('kbd');
-  playKey.className = 'vasu-keycap';
-  playKey.textContent = 'P';
-  const playLabel = document.createElement('span');
-  playLabel.textContent = 'Play Day';
-  playBtn.append(playKey, playLabel);
-  playBtn.setAttribute('aria-pressed', 'false');
-  playBtn.addEventListener('click', () => {
+  const dayBtn = document.createElement('button');
+  dayBtn.type = 'button';
+  dayBtn.className = 'vasu-float-pill';
+  dayBtn.setAttribute('aria-label', 'Play Day');
+  dayBtn.title = 'Play Day (P)';
+  dayBtn.setAttribute('aria-pressed', 'false');
+  dayBtn.textContent = '⏾ ☀️ ⏾';
+  dayBtn.addEventListener('click', () => {
     toggleDayTimelapse();
   });
   window.addEventListener('vasu:timelapse-state', (ev: Event) => {
     const { playing, paused, hour } = (ev as CustomEvent<DayTimelapseState>).detail;
-    playBtn.setAttribute('aria-pressed', String(playing));
+    dayBtn.setAttribute('aria-pressed', String(playing));
     const hh = String(Math.floor(hour)).padStart(2, '0');
     const mm = String(Math.floor((hour % 1) * 60)).padStart(2, '0');
-    const nextLabel = playing ? `Pause Day (${hh}:${mm})` : paused ? `Resume Day (${hh}:${mm})` : 'Play Day';
-    if (playLabel.textContent !== nextLabel) playLabel.textContent = nextLabel;
+    dayBtn.textContent = playing ? `⏸ ${hh}:${mm}` : paused ? `▶ ${hh}:${mm}` : '⏾ ☀️ ⏾';
   });
-  bar.append(playBtn);
-
-  const backBtn = document.createElement('button');
-  backBtn.type = 'button';
-  backBtn.className = 'vasu-keybar-item vasu-keybar-btn';
-  backBtn.innerHTML = `<kbd class="vasu-keycap">Esc</kbd><span>← Back</span>`;
-  backBtn.addEventListener('click', () => {
-    window.history.back();
-  });
-  bar.append(backBtn);
-
-  document.body.append(bar);
-}
-
-function mountScrollTopButton(): void {
-  if (document.querySelector('.vasu-scroll-top')) return;
 
   const btn = document.createElement('button');
   btn.type = 'button';
@@ -83,7 +57,9 @@ function mountScrollTopButton(): void {
   btn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-  document.body.append(btn);
+
+  wrap.append(lookBtn, dayBtn, btn);
+  document.body.append(wrap);
 
   const sync = (): void => {
     btn.classList.toggle('is-visible', window.scrollY > 240);
@@ -190,13 +166,7 @@ function bindKeyboardNavigation(): void {
     if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
     const k = e.key.toLowerCase();
-    if (k === '1') void navigateTo('/index.html');
-    else if (k === '2') void navigateTo('/features.html');
-    else if (k === '3') void navigateTo('/why-us.html');
-    else if (k === '4') void navigateTo('/manifesto.html');
-    else if (k === '5' || k === 'd') void navigateTo('/download.html');
-    else if (k === 'l') cycleAmbientDesign();
+    if (k === 'l') cycleAmbientDesign();
     else if (k === 'p') toggleDayTimelapse();
-    else if (k === 'escape') window.history.back();
   });
 }

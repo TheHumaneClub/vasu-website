@@ -41,7 +41,7 @@ export interface DayTimelapseState {
   phaseLabel: string;
 }
 
-const TIMELAPSE_DURATION_MS = 30_000; // Full 24-hour cycle in 30 seconds
+const TIMELAPSE_DURATION_MS = 15_000; // Full 24-hour cycle in 15 seconds
 let timelapsePlaying = false;
 let timelapsePaused = false;
 let timelapseElapsedMs = 0;
