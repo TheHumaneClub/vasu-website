@@ -1,20 +1,15 @@
 # Vasu
 
-> Edit video like a document. Show Vasu. Repeat. Vasu learns. Vasu automates.
+> Video Editor for Writers. Only you know your argument. Shape the first cut in minutes like Google Docs, then publish or hand it to your video editor.
 
-Vasu is a desktop video editor for Apple Silicon Macs designed exclusively for dialogue-heavy video: podcasts, interviews, talking heads, tutorials, and meetings. Creators edit by reading and reviewing a plain-text transcript while their original video stays untouched on their Mac.
+Vasu is a desktop video editor for Apple Silicon Macs (macOS 14+) built for dialogue-heavy video: podcasts, interviews, talking heads, tutorials, lectures, and recorded meetings.
 
 ## Key Facts
-- **Category:** Dialogue-first video editor for macOS (Apple Silicon)
-- **Primary Workflow:** Read the transcript, review reversible cut and cleanup suggestions from the keyboard, and export clean cuts, repaired audio, and subtitles.
-- **Languages:** English and Indic languages (including multilingual dialogue).
-- **Privacy:** Source video files stay on the creator's Mac and are never uploaded or overwritten.
-- **Creator Control:** Vasu never returns finished clips without the creator's review. Every cut is reversible and undoable.
-- **Pro Editor Handoff:** Designed to prepare clean rough cuts, repaired dialogue audio, and captions for seamless handoff into professional NLEs.
-
-## Pages
-- [Home](/): Plain-language introduction for creators who want to edit dialogue-heavy videos without timeline friction.
-- [Features](/features): Overview of transcript-first editing, reversible cuts, speaker grouping, English & Indic support, audio cleanup, and export.
-- [Why Us](/why-us): Detailed video-editing guarantees for professional editors (non-destructive source preservation, preserved original timecodes, loudness normalization, stem repair, and NLE handoff).
-- [Manifesto](/manifesto): Vasu's philosophy on calm tools, creator review, learnable workflows, and local ownership.
-- [Download](/download): Download Vasu for Apple Silicon Macs (macOS 14 or later).
+- **Category:** Dialogue-first video editor for macOS (Apple Silicon M1, M2, M3, M4)
+- **Primary Workflow:** Drop your recording, review AI-proposed cuts and edit by text like Google Docs, clean up dialogue audio, and export directly or hand off to a professional video editor.
+- **Local-First & Cost-Controlled:** Runs locally on your Mac by default with no mandatory cloud uploads of GB/TB raw footage. Deterministic code handles routine audio/video fixes with zero LLM tokens; LLMs are used selectively only when editorial context is needed, with clear per-job cost and token accounting.
+- **Languages:** English and Indic languages (Hindi, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Bengali, Punjabi) with speaker separation and automatic speaker-labeled captions (SRT, VTT, TTML, embedded).
+- **Audio Post-Production:** Non-destructive stem separation, Loudness Radar, DeHummer, Hard Limiter, Fill Left/Right, Highpass Filter, Click Remover, Audio Gain, Speaker Auto-Match, Auto-Ducking, DeEsser, Plosive Repair, natural edit-point crossfades, per-preset loudness normalization (-14 / -16 LUFS), optional EBU R128 (-23 LUFS) / ATSC A/85 (-24 LKFS), and 48 kHz / 24-bit WAV dialogue & M&E stems.
+- **Video Quality:** VFR-to-CFR audio sync, 10-bit HDR10 & HLG preservation, Auto Tone Mapping to Rec.709 SDR, broadcast-safe 16-235 levels, Auto-Crop Black Bars, Target File-Size Export, Apple ProRes 422 HQ mezzanine masters, and hardware-accelerated Apple Silicon encoding.
+- **Pro Editor Handover:** Exports editable Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), and markers.
+- **Maker & Contact:** Built by The Humane Club (https://humane.club/) · the@humane.club

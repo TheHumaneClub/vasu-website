@@ -5,31 +5,74 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="/logos/logo.png" />
   <link rel="apple-touch-icon" href="/logos/logo.png" />
-  <title>Vasu — Edit video like a document</title>
+  <title>Vasu — Video Editor for Writers</title>
   <meta name="description" content="Vasu lets you edit podcasts, interviews, tutorials, and talking-head videos simply by reading and editing the words. Built for Apple Silicon Macs." />
   <link rel="canonical" href="https://vasu.app/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Vasu — Edit video like a document" />
-  <meta property="og:description" content="Show Vasu. Repeat. Vasu learns. Vasu automates. Edit dialogue-heavy video by reading text on your Mac." />
+  <meta property="og:title" content="Vasu — Video Editor for Writers" />
+  <meta property="og:description" content="Only you know your argument. Shape the first cut in minutes like Google Docs, then publish or hand off an editable timeline to your video editor." />
   <meta property="og:url" content="https://vasu.app/" />
+  <meta property="og:image" content="https://vasu.app/demo.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://vasu.app/demo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Vasu",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "macOS 14+ (Apple Silicon)",
-    "description": "Dialogue-first video editor for podcasts, interviews, talking heads, tutorials, and meetings. Edit the words and the video follows while your original recording stays untouched on your Mac.",
-    "inLanguage": ["en", "hi", "ta", "te", "kn", "ml", "mr", "gu", "bn", "pa"],
-    "url": "https://vasu.app/"
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Vasu",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "macOS 14+ (Apple Silicon)",
+        "description": "Dialogue-first video editor for writers, podcasts, interviews, talking heads, tutorials, and meetings. Edit the words like Google Docs while your original recording stays untouched on your Mac.",
+        "inLanguage": ["en", "hi", "ta", "te", "kn", "ml", "mr", "gu", "bn", "pa"],
+        "url": "https://vasu.app/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Vasu hand off editable timelines to Premiere Pro, DaVinci Resolve, and Final Cut Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Vasu exports Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), markers, Apple ProRes 422 HQ masters, and separated 48 kHz / 24-bit WAV dialogue and M&E stems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Vasu upload raw video files to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Vasu runs locally on Apple Silicon Macs by default with local transcription and deterministic audio/video processing. Your original recordings stay on your Mac and are never overwritten."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What audio and broadcast standards does Vasu support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vasu includes non-destructive stem separation, DeHummer, Hard Limiter, Highpass Filter, Click Remover, DeEsser, Plosive Repair, Auto-Ducking, per-preset loudness normalization (-14 / -16 LUFS), and optional EBU R128 (-23 LUFS) or ATSC A/85 (-24 LKFS) broadcast loudness."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Vasu support English and Indian languages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Vasu supports English and Indic languages natively, including multilingual conversations with speaker separation and automatic speaker-labeled SRT, VTT, TTML, and embedded captions."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/main-B8nvQi85.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-BToBpwDC.css">
+  <script type="module" crossorigin src="/assets/main-CFK0UCdi.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-C4IvDIGb.css">
 </head>
 <body>
   <div class="vasu-stage">
@@ -41,7 +84,7 @@
           Only you know your argument. Shape the first cut in minutes, then publish or hand it to your video editor. Ideal for podcasts, interviews, talking heads, and meetings.
         </p>
         <div class="vasu-download-cta-wrap vasu-download-cta-left" id="download">
-          <a class="vasu-download-btn" href="#download"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
+          <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
           <p class="vasu-download-note">Exclusively for Apple Silicon and macOS 14 or later</p>
         </div>
       </div>
@@ -59,18 +102,18 @@
       </p>
     </section>
     <section class="vasu-paper-card">
-      <h3>Oh the drudgery...</h3>  
-      <p>Ever spent two hours scrubbing back and forth through a 60-minute timeline just to cut 10 minutes of dead air?</p>
+      <h3>[Before] The drudgery of video cleaning</h3>  
+      <p>Rewind, re-watch, and make 50 micro-cuts to shave 10 minutes off an hour-long video</p>
       <video src="/hero-finalcut.mp4" autoplay muted loop playsinline></video>
       <br/>
-      <h3>With Vasu, edit a video how you’d like a Google Doc.</h3>
-        <p>AI proposes cuts. You can reject it.</p>
+      <h3>[After] With Vasu, edit a video how you’d like a Google Doc.</h3>
+        <p>AI proposes cuts. You can reject them.</p>
         <img src="/assets/reject-predicted-edits-BMYkzwgM.jpg" alt="Reject predicted edits."/>
         <br/>
-        <p>Or make your own manually or using LLMs.</p>
+        <p>Make your own manually, or with LLMs.</p>
         <img src="/assets/cut-Cr96Euxy.jpg" alt="Make your own cuts."/>
         <br/>
-        <p>Show Vasu how you edit. Vasu learns. Every subsequent video takes less time than the last.</p>
+        <p>✨ Show Vasu how you edit. Vasu learns. Every subsequent video takes less time than the last.</p>
       </section>
       <section class="vasu-paper-card">
         <h3>Clean your transcript so your captions come out right.</h3>
@@ -82,16 +125,17 @@
       </section>
       <section class="vasu-paper-card">
         <h3>Enhance your video with only cuts you've made. Or Enhance all.</h3>
-        <img src="/assets/enhance-video-CsfAxDjn.jpg" alt="Enhance your video with your edits."/>
+        <img src="/assets/enhance-video-DLDfPz50.jpg" alt="Enhance your video with your edits."/>
       </section>
       <section class="vasu-paper-card">
-        <h3>Export</h3>
         <div class="vasu-card-two-col">
           <div>
-            <p>For most of us, good enough, fast, and reliable video editing beats complicated. Just export and publish on social media and move on to the next task on your plate.</p>
+            <h3>Export, post, and move on.</h3>
+            <p>For most creators, shipping "good enough" fast beats agonizing over perfection.</p>
           </div>
           <div>
-            <p>For big firms: Subject-matter experts can prepare the rough cut themselves. Professional editors pick up where they left off.</p>
+            <h3>Seamless handover.</h3>
+            <p>Authors and interviewers prepare the first cut with Vasu. Video editors polish the visuals.</p>
           </div>
         </div>
         <div class="vasu-card-two-col">
@@ -101,7 +145,7 @@
           </div>
           <div>
             
-        <img src="/assets/export-for-editor-B5TtwnCU.jpg" alt="Export your video in the size you prefer ."/>
+        <img src="/assets/export-for-editor-B5TtwnCU.jpg" alt="Hand over an editable timeline to your video editor."/>
           </div>
         </div>
       </section>
@@ -114,7 +158,7 @@
           <p class="vasu-wallet-quote">Cloud video editors sound great on 𝕏 until you work with real footage.<br/><br/>Projects run into GBs. India is both bandwidth and GPU constrained. <mark class="vasu-wallet-mark">Use the compute you already own.</mark></p>
         </div>
         <div class="vasu-wallet-item">
-          <p class="vasu-wallet-quote">Hasn't Claude and ChatGPT has solved video editing entirely?<br/><br/>You'll run out of your credits very fast if you use LLM for every minor edit. <mark class="vasu-wallet-mark">Spend on tokens only when intelligence is required.</mark></p>
+          <p class="vasu-wallet-quote">Haven't Claude and ChatGPT solved video editing entirely?<br/><br/>You'll run out of your credits very fast if you use an LLM for every minor edit. <mark class="vasu-wallet-mark">Spend on tokens only when intelligence is required.</mark></p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">Autonomous loops look great in demos, right up until the bill lands.<br/><br/><mark class="vasu-wallet-mark">Clear per-job cost and token accounting</mark> with bounded requests and safe retries so nothing runs away with your spend.</p>
@@ -285,9 +329,13 @@
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
       <div class="vasu-download-cta-wrap">
-        <a class="vasu-download-btn" href="#download"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
+        <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac"><span>Download for</span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
         <p class="vasu-download-note">Exclusively for Apple Silicon and macOS 14 or later</p>
       </div>
+
+      <footer class="vasu-site-footer">
+        <p>Built by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a> · <a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></p>
+      </footer>
 
     </main>
   </div>
