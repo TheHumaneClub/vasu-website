@@ -152,6 +152,85 @@ html, body {
   color: var(--ink);
 }
 
+/* Split hero: copy left, demo.jpg right */
+.vasu-hero-split {
+  width: min(820px, calc(100vw - 40px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 24px;
+  margin: 28px 0 18px;
+}
+
+.vasu-hero-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.vasu-hero-logo-link .vasu-brand-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+}
+
+.vasu-hero-split-copy {
+  text-align: left;
+}
+
+.vasu-hero-split-copy .vasu-page-title {
+  font-size: 46px;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  margin: 0 0 16px;
+  color: var(--ink);
+  text-shadow: 0 1px 14px rgba(255, 252, 244, 0.72);
+}
+
+.vasu-hero-split-copy .vasu-hero-sub {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.56;
+  margin: 0 0 24px;
+  color: var(--ink);
+}
+
+.vasu-download-cta-wrap.vasu-download-cta-left {
+  align-items: flex-start;
+  text-align: left;
+  margin: 0;
+}
+
+.vasu-hero-demo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  border: 1px solid rgba(30, 29, 27, 0.12);
+  box-shadow: 0 20px 50px rgba(30, 29, 27, 0.16), 0 4px 12px rgba(30, 29, 27, 0.08);
+}
+
+@media (max-width: 860px) {
+  .vasu-hero-split {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .vasu-hero-split-copy {
+    text-align: center;
+  }
+  .vasu-download-cta-left {
+    align-items: center;
+    text-align: center;
+  }
+}
+
 .vasu-hero-pill-row {
   display: flex;
   flex-wrap: wrap;
@@ -320,6 +399,36 @@ html, body {
   font-size: 15.5px;
   line-height: 1.58;
   margin: 0 0 14px;
+}
+
+.vasu-paper-card img,
+.vasu-paper-card video {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid rgba(30, 29, 27, 0.12);
+  box-shadow: 0 14px 36px rgba(30, 29, 27, 0.18), 0 4px 12px rgba(30, 29, 27, 0.1);
+}
+
+.vasu-card-two-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .vasu-card-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vasu-paper-card img {
+  border: 1px solid rgba(22, 21, 19, 0.10);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(22, 21, 19, 0.06), 0 12px 32px rgba(22, 21, 19, 0.12);
 }
 
 .vasu-section-num {
