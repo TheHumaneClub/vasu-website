@@ -5,15 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="/logos/logo.png" />
   <link rel="apple-touch-icon" href="/logos/logo.png" />
-  <title>Vasu — Video Editor for Writers</title>
-  <meta name="description" content="Vasu lets you edit podcasts, interviews, tutorials, and talking-head videos simply by reading and editing the words. Built for Apple Silicon Macs." />
+  <title>Vasu — Video Editor for Writers | Local-First Mac Video Editor</title>
+  <meta name="description" content="Only you know your argument. Cut the words and the video follows. Local-first, text-based video editor for podcasts, interviews, and talks on Apple Silicon Macs." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://vasu.app/" />
+  <link rel="alternate" type="text/plain" title="Vasu LLMs.txt" href="https://vasu.app/llms.txt" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vasu" />
   <meta property="og:title" content="Vasu — Video Editor for Writers" />
-  <meta property="og:description" content="Only you know your argument. Cut the words. The video follows. For podcasts, interviews, talking heads, and talks. Publish or send to your editor." />
+  <meta property="og:description" content="Only you know your argument. Cut the words. The video follows. Ideal for podcasts, interviews, and talks on Apple Silicon Macs." />
   <meta property="og:url" content="https://vasu.app/" />
   <meta property="og:image" content="https://vasu.app/demo.jpg" />
+  <meta property="og:image:alt" content="Vasu text-based video editor showing automatic cuts, transcript editing, and timeline export" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vasu — Video Editor for Writers" />
+  <meta name="twitter:description" content="Cut the words. The video follows. Local-first video editor for podcasts, interviews, and talks on Apple Silicon Macs." />
   <meta name="twitter:image" content="https://vasu.app/demo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,17 +29,79 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
+        "@type": "Organization",
+        "@id": "https://humane.club/#org",
+        "name": "The Humane Club",
+        "url": "https://humane.club/",
+        "email": "the@humane.club"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://vasu.app/#website",
         "name": "Vasu",
+        "url": "https://vasu.app/",
+        "publisher": { "@id": "https://humane.club/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://vasu.app/#app",
+        "name": "Vasu",
+        "alternateName": "Vasu Video Editor",
         "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Text-Based Video Editor",
         "operatingSystem": "macOS 14+ (Apple Silicon)",
-        "description": "Dialogue-first video editor for writers, podcasts, interviews, talking heads, tutorials, and meetings. Edit the words like Google Docs while your original recording stays untouched on your Mac.",
+        "softwareRequirements": "Apple Silicon Mac (M1 or newer) running macOS 14 or later",
+        "description": "Local-first, dialogue-driven video editor for writers, podcasts, interviews, talking heads, and talks. Edit video by reading and cutting the transcript while your original recordings stay untouched on your Mac.",
         "inLanguage": ["en", "hi", "ta", "te", "kn", "ml", "mr", "gu", "bn", "pa"],
-        "url": "https://vasu.app/"
+        "url": "https://vasu.app/",
+        "screenshot": "https://vasu.app/demo.jpg",
+        "publisher": { "@id": "https://humane.club/#org" },
+        "featureList": [
+          "Local transcription in English and nine Indian languages",
+          "Automatic speaker labeling and transcript-based ripple cutting",
+          "Automatic detection of silences, fillers, stutters, and retakes",
+          "Broadcast-grade non-destructive audio repair and loudness normalization",
+          "Editable timeline handover via FCPXML, Adobe Premiere Pro XML, OTIO, and CMX 3600 EDL",
+          "Direct MP4 export with speaker-labeled SRT, VTT, and TTML captions",
+          "Zero video uploads with local Apple Silicon processing"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to edit dialogue video by reading the transcript in Vasu",
+        "description": "Turn a raw podcast, interview, or talking-head video into a tight cut in three steps on your Mac.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Drop in a video",
+            "text": "Vasu transcribes English and nine Indian languages locally, labels speakers, and marks silences, fillers, and retakes automatically."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Edit the transcript",
+            "text": "Select any line and cut it—the video follows immediately while your original file stays untouched."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Publish or send to your video editor",
+            "text": "Export a ready-to-upload MP4 with captions and balanced audio, or hand over an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve."
+          }
+        ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is Vasu different from Descript or Recut?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unlike cloud-first editors such as Descript, Vasu never uploads multi-gigabyte video files and runs natively on Apple Silicon Macs without browser lag. Unlike silence-only cutters such as Recut, Vasu edits by transcript in English and nine Indian languages, repairs audio non-destructively, and hands off editable broadcast timelines with clip handles and markers."
+            }
+          },
           {
             "@type": "Question",
             "name": "Can Vasu hand off editable timelines to Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro?",
@@ -63,7 +131,15 @@
             "name": "Does Vasu support English and Indian languages?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Vasu supports English and Indic languages natively, including multilingual conversations with speaker separation and automatic speaker-labeled SRT, VTT, TTML, and embedded captions."
+              "text": "Yes. Vasu supports English and nine Indian languages natively, including multilingual conversations with speaker separation and automatic speaker-labeled SRT, VTT, TTML, and embedded captions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the system requirements for Vasu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vasu requires an Apple Silicon Mac (M1 or newer) running macOS 14 (Sonoma) or later."
             }
           }
         ]
