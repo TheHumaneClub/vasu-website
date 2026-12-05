@@ -1,0 +1,1 @@
+import"./vasu-CcU4AP_d.js";import"./sunlightBackground-BpwiOYpE.js";import{T as o}from"./threeBoxDemo-BUHocOEO.js";function t(){const e=document.querySelector("[data-vasu-three-box]");e&&new o(e)}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t):t();

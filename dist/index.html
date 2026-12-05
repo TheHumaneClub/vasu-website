@@ -10,14 +10,14 @@
   <link rel="canonical" href="https://vasu.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Vasu — Video Editor for Writers" />
-  <meta property="og:description" content="Only you know your argument. Shape the first cut in minutes like Google Docs, then publish or hand off an editable timeline to your video editor." />
+  <meta property="og:description" content="Only you know your argument. Cut the words. The video follows. For podcasts, interviews, talking heads, and talks. Publish or send to your editor." />
   <meta property="og:url" content="https://vasu.app/" />
   <meta property="og:image" content="https://vasu.app/demo.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://vasu.app/demo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Inter:wght@900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -36,10 +36,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can Vasu hand off editable timelines to Premiere Pro, DaVinci Resolve, and Final Cut Pro?",
+            "name": "Can Vasu hand off editable timelines to Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Vasu exports Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), markers, Apple ProRes 422 HQ masters, and separated 48 kHz / 24-bit WAV dialogue and M&E stems."
+              "text": "Yes. Vasu exports Adobe Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), markers, Apple ProRes 422 HQ masters, and separated 48 kHz / 24-bit WAV dialogue and M&E stems."
             }
           },
           {
@@ -120,26 +120,6 @@
     }
 
     @media (max-width: 860px) {
-      .vasu-hero-split-copy {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center !important;
-      }
-
-      .vasu-hero-split-copy .vasu-hero-sub {
-        margin-left: auto !important;
-        margin-right: auto !important;
-        max-width: 540px !important;
-        text-align: center !important;
-      }
-
-      .vasu-download-cta-left {
-        align-items: center !important;
-        text-align: center !important;
-        width: 100%;
-      }
-
       .vasu-wallet-grid {
         grid-template-columns: 1fr !important;
         max-width: 540px;
@@ -148,28 +128,106 @@
     }
 
     /* -----------------------------------------------------------------------
-       2026 Modern Spatial / Liquid Glass Design System
+       2026 Modern Spatial / Liquid Glass Design System + First-Fold Live Demo
        ----------------------------------------------------------------------- */
-    .vasu-hero-split {
-      padding-top: 44px !important;
-      padding-bottom: 24px !important;
-      gap: 52px !important;
+    .vasu-stage {
+      padding: 0 0 84px !important;
     }
 
-    .vasu-hero-logo-link {
-      font-weight: 700 !important;
-      letter-spacing: -0.025em !important;
-      margin-bottom: 20px !important;
+    .vasu-top-bar {
+      width: 100%;
+      max-width: 1180px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 0 auto 12px;
     }
 
-    .vasu-brand-logo {
-      border-radius: 14px;
-      box-shadow: 0 0 0 1px rgba(10, 30, 62, 0.07),
-                  0 8px 24px -6px rgba(10, 42, 92, 0.14);
+    .vasu-top-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #091322;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .vasu-top-brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      box-shadow: 0 0 0 1px rgba(10, 30, 62, 0.08),
+                  0 6px 18px -4px rgba(10, 42, 92, 0.16);
+    }
+
+    .vasu-top-cta {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .vasu-top-sub {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: #000000;
+      margin: 0;
+    }
+
+    .vasu-download-btn-sm {
+      padding: 10px 20px !important;
+      font-size: 14.5px !important;
+      gap: 7px !important;
+    }
+
+    .vasu-fold-head {
+      width: min(820px, calc(100vw - 40px));
+      margin: auto;
+      padding: 28px 0;
+      text-align: center;
+    }
+
+    .vasu-fold-title {
+      font-family: "Inter", var(--font-sans) !important;
+      font-size: clamp(38px, 4.4vw, 56px) !important;
+      font-weight: 900 !important;
+      line-height: 1.03 !important;
+      letter-spacing: -0.045em !important;
+      margin: 0 0 12px !important;
+      text-wrap: balance;
+    }
+
+    .vasu-fold-sub {
+      margin: 0 auto !important;
+      max-width: 740px;
+      font-size: 17px !important;
+      line-height: 1.5 !important;
+      font-weight: 500 !important;
+      color: #000000 !important;
+      text-wrap: balance;
+    }
+
+    .vasu-essay .vasu-faq-heading,
+    .vasu-faq-heading {
+      font-size: clamp(24px, 2.6vw, 32px) !important;
+      line-height: 1.15 !important;
+      letter-spacing: -0.03em !important;
+    }
+
+    @media (max-width: 720px) {
+      .vasu-fold-title {
+        font-size: 36px !important;
+      }
+      .vasu-fold-sub {
+        font-size: 15px !important;
+      }
     }
 
     .vasu-page-title,
-    .vasu-hero-logo-link,
+    .vasu-top-brand,
     .vasu-faq-heading,
     .vasu-wallet-quote,
     .vasu-paper-card h3,
@@ -177,23 +235,6 @@
     .vasu-faq-item summary {
       color: #091322 !important;
       text-shadow: none !important;
-    }
-
-    .vasu-hero-split-copy .vasu-page-title {
-      font-size: clamp(42px, 4.5vw, 56px) !important;
-      line-height: 1.02 !important;
-      letter-spacing: -0.044em !important;
-      margin-bottom: 18px !important;
-      text-wrap: balance;
-    }
-
-    .vasu-hero-split-copy .vasu-hero-sub {
-      font-size: 18px !important;
-      line-height: 1.58 !important;
-      font-weight: 500 !important;
-      max-width: 460px;
-      margin-bottom: 28px !important;
-      text-wrap: balance;
     }
 
     /* High-contrast crisp ink for effortless readability over pure white and clear sky squares */
@@ -266,28 +307,6 @@
 
     .vasu-download-btn:active {
       transform: translateY(0px) scale(0.985);
-    }
-
-    /* 2026 Floating Liquid Glass Halo around Hero Product Showcase */
-    .vasu-hero-split-media {
-      position: relative;
-      padding: 5px;
-      border-radius: 20px;
-      background: rgba(255, 255, 255, 0.58);
-      backdrop-filter: blur(18px) saturate(1.5);
-      -webkit-backdrop-filter: blur(18px) saturate(1.5);
-      border: 1px solid rgba(255, 255, 255, 0.92);
-      box-shadow:
-        0 0 0 1px rgba(10, 48, 102, 0.06),
-        var(--sun-shadow-x) var(--sun-shadow-y) 64px -12px rgba(10, 48, 102, 0.16),
-        0 4px 16px rgba(10, 48, 102, 0.06);
-    }
-
-    .vasu-hero-demo-img {
-      border: 1px solid rgba(10, 48, 102, 0.08) !important;
-      border-radius: 15px !important;
-      box-shadow: none !important;
-      filter: saturate(0.88) contrast(1.01);
     }
 
     /* Frosted Liquid Glass Cards */
@@ -424,7 +443,7 @@
 
     /* DARK MODE: 2026 Spatial Pacific Midnight & Dark Liquid Glass */
     .is-dark-sunlight .vasu-page-title,
-    .is-dark-sunlight .vasu-hero-logo-link,
+    .is-dark-sunlight .vasu-top-brand,
     .is-dark-sunlight .vasu-faq-heading,
     .is-dark-sunlight .vasu-wallet-quote,
     .is-dark-sunlight .vasu-paper-card h3,
@@ -435,6 +454,7 @@
     }
 
     .is-dark-sunlight .vasu-hero-sub,
+    .is-dark-sunlight .vasu-fold-sub,
     .is-dark-sunlight .vasu-hero-outside-cardless .vasu-hero-sub,
     .is-dark-sunlight .vasu-faq-sub,
     .is-dark-sunlight .vasu-paper-card p,
@@ -442,6 +462,7 @@
       color: #DCE7F5 !important;
     }
 
+    .is-dark-sunlight .vasu-top-sub,
     .is-dark-sunlight .vasu-download-note,
     .is-dark-sunlight .vasu-site-footer,
     .is-dark-sunlight .vasu-site-footer a {
@@ -454,14 +475,6 @@
       box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.35),
         0 14px 36px -8px rgba(10, 132, 255, 0.50) !important;
-    }
-
-    .is-dark-sunlight .vasu-hero-split-media {
-      background: rgba(15, 27, 48, 0.58);
-      border-color: rgba(168, 212, 255, 0.18);
-      box-shadow:
-        0 0 0 1px rgba(168, 212, 255, 0.08),
-        var(--sun-shadow-x) var(--sun-shadow-y) 68px -10px rgba(0, 0, 0, 0.65);
     }
 
     .is-dark-sunlight .vasu-paper-card {
@@ -520,122 +533,99 @@
       box-shadow: 0 0 0 4px rgba(41, 151, 255, 0.20) !important;
     }
   </style>
-  <script type="module" crossorigin src="/assets/vasu-CcU4AP_d.js"></script>
-  <script type="module" crossorigin src="/assets/sunlightBackground-BpwiOYpE.js"></script>
+  <script type="module" crossorigin src="/assets/main-Cy2t0eKP.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/vasu-CcU4AP_d.js">
+  <link rel="modulepreload" crossorigin href="/assets/sunlightBackground-BpwiOYpE.js">
+  <link rel="modulepreload" crossorigin href="/assets/threeBoxDemo-BUHocOEO.js">
   <link rel="stylesheet" crossorigin href="/assets/vasu-DQcoqIn1.css">
+  <link rel="stylesheet" crossorigin href="/assets/threeBoxDemo-B_M-R2Xm.css">
 </head>
 <body>
   <div class="vasu-stage">
-    <section class="vasu-hero-split">
-      <div class="vasu-hero-split-copy">
-        <a class="vasu-hero-logo-link" href="/index.html" aria-label="Vasu Home"><img class="vasu-brand-logo" src="/logos/logo.png" alt="" width="56" height="56" /><span>Vasu</span></a>
-        <h1 class="vasu-page-title">Video Editor for Writers</h1>
-        <p class="vasu-hero-sub">
-          Only you know your argument. Shape the first cut in minutes, then publish or hand it to your video editor. Ideal for podcasts, interviews, talking heads, and meetings.
-        </p>
-        <div class="vasu-download-cta-wrap vasu-download-cta-left" id="download">
-          <a class="vasu-download-btn" href="#download" aria-label="Download for Mac"><span>Download for Mac </span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
-          <p class="vasu-download-note">Apple Silicon, macOS 14 or later. Runs on your Mac, so nothing gets uploaded.</p>
+    <div class="vasu-first-fold-viewport">
+      <header class="vasu-top-bar">
+        <a class="vasu-top-brand" href="/index.html" aria-label="Vasu Home">
+          <img src="/logos/logo.png" alt="" width="34" height="34" />
+          <span>Vasu</span>
+        </a>
+        <div class="vasu-top-cta" id="download">
+          <a class="vasu-download-btn vasu-download-btn-sm" href="#download" aria-label="Download for Mac">
+            <span>Download for Mac</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+          </a>
+          <span class="vasu-top-sub">Apple Silicon Macs, macOS 14+.</span>
         </div>
-      </div>
-      <div class="vasu-hero-split-media">
-        <img src="/demo.jpg" alt="Vasu video editor interface" class="vasu-hero-demo-img" fetchpriority="high" decoding="async" />
-      </div>
-    </section>
+      </header>
+
+      <section class="vasu-fold-head">
+        <h1 class="vasu-page-title vasu-fold-title">Video Editor for Writers</h1>
+        <p class="vasu-fold-sub">
+          Only you know your argument. Cut the words. The video follows. Ideal for podcasts, interviews, and talks.
+        </p>
+      </section>
+
+      <section class="tb-breakout tb-first-fold" aria-label="Interactive three-step audio editing and export demo">
+        <div data-vasu-three-box>
+          <article class="vasu-paper-card">
+            <h3>Step 1 — Drop in a video. Vasu transcribes English and nine Indian languages, labels speakers, and marks the cuts.</h3>
+            <p>Vasu marks silences, fillers, and stumbles automatically (32% saved). Click any cut to keep it.</p>
+            <h3>Step 2 — After AI has cleaned, you can manually edit more.</h3>
+            <p>Swipe across any words to cut them immediately and tighten the recording in place.</p>
+            <h3>Step 3</h3>
+            <p>Publish yourself: tighter videos keep people watching. Or send to video editor: hand over an editable sequence, not just an MP4.</p>
+          </article>
+        </div>
+      </section>
+    </div>
 
     <main class="vasu-pricing-stack vasu-essay">
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
-<section class="vasu-hero-outside-cardless">
-      <p class="vasu-hero-sub">
-        Drop in a recording. Vasu transcribes it in English and Indic languages, labels each speaker, and suggests the cuts.
-      </p>
-    </section>
-    <section class="vasu-paper-card">
-      <h3>Cleaning video by hand is painful.</h3>  
-      <p>Rewind, re-watch, and make 50 micro-cuts just to trim 10 minutes from an hour.</p>
-      <video src="/hero-finalcut.mp4" autoplay muted loop playsinline></video>
-      <br/>
-      <h3>With Vasu, you edit the transcript and the video follows.</h3>
-        <p>Vasu suggests cuts. Keep or reject each one.</p>
-        <img src="/assets/reject-predicted-edits-BMYkzwgM.jpg" alt="Reject predicted edits."/>
-        <br/>
-        <p>Make your own cuts by hand, or ask an AI model.</p>
-        <img src="/assets/cut-Cr96Euxy.jpg" alt="Make your own cuts."/>
-        <br/>
-        <p>✨ Vasu learns how you edit, so each video takes less time than the last.</p>
-      </section>
-      <section class="vasu-paper-card">
-        <h3>Fix the transcript so your captions come out right.</h3>
-        <p>Correct names and terms once, everywhere.</p>
-        <img src="/assets/fix-spelling-B_0CIwzf.jpg" alt="Fix spellings so your captions come out right."/>
-        <br/>
-        <p>Name each speaker and assign lines to the right person.</p>
-        <img src="/assets/name-speakers-D8GEe6Jv.jpg" alt="Name speakers and allocate parts to specific speakers."/>
-      </section>
-      <section class="vasu-paper-card">
-        <h3>Clean up the audio and video in one click, either just the parts you've cut or the whole recording. Your original file is never touched.</h3>
-        <img src="/assets/enhance-video-DLDfPz50.jpg" alt="Enhance your video with your edits."/>
-      </section>
-      <section class="vasu-paper-card">
-        <div class="vasu-card-two-col">
-          <div>
-            <h3>Export and publish</h3>
-            
-          </div>
-          <div>
-            <h3>Or hand it to your editor</h3>
-            
-          </div>
-        </div>
-        <div class="vasu-card-two-col">
-          <div>
-            
-            <p>For many, shipping "good enough" fast beats agonizing over perfection.</p>
-          </div>
-          <div>
-            
-            <p>You make the first cut. Your editor opens it in Premiere Pro, Final Cut Pro or DaVinci Resolve with every cut still editable.</p>
-          </div>
-        </div>
-        <div class="vasu-card-two-col">
-          <div>
-            
-            <img src="/assets/export-for-yourself-BluJ4fKX.jpg" alt="Export your video in the size you prefer."/>
-          </div>
-          <div>
-            
-        <img src="/assets/export-for-editor-B5TtwnCU.jpg" alt="Hand over an editable timeline to your video editor."/>
-          </div>
-        </div>
-      </section>
-
-      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
-
-      <h2 class="vasu-faq-heading" id="easy-on-the-wallet">Built in India, for real footage</h2>
+      <h2 class="vasu-faq-heading" id="vasu-learns">Show Vasu. Repeat. Vasu learns.</h2>
       <div class="vasu-wallet-grid">
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            Projects run into gigabytes, and uploading them is slow and expensive. <mark class="vasu-wallet-mark">Vasu runs on the Mac you already own.</mark>
+            Every cut you keep or reject teaches Vasu your taste. <mark class="vasu-wallet-mark">Every video takes less work than the last.</mark>
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">Vasu uses AI models only where they're needed</mark>, so routine edits don't use up your credits.
+            Fix a name or spelling once. <mark class="vasu-wallet-mark">Vasu remembers it across every future video.</mark>
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">You see the cost and token use for every job</mark>, with limits built in, so there are no surprise bills.
+            Keep your natural pauses or cut tight. <mark class="vasu-wallet-mark">Your pacing, never a generic template.</mark>
+          </p>
+        </div>
+      </div>
+
+      <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
+
+      <h2 class="vasu-faq-heading" id="easy-on-the-wallet">Built for real footage. Runs on your Mac.</h2>
+      <div class="vasu-wallet-grid">
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">
+            Raw video runs into gigabytes. <mark class="vasu-wallet-mark">Vasu runs natively on the Mac you already own.</mark>
+          </p>
+        </div>
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">
+            Routine cuts and cleanup run locally. <mark class="vasu-wallet-mark">Vasu uses AI only when you ask.</mark>
+          </p>
+        </div>
+        <div class="vasu-wallet-item">
+          <p class="vasu-wallet-quote">
+            <mark class="vasu-wallet-mark">See the exact cost in the window</mark>, with spending limits built in.
             </p>
         </div>
       </div>
 
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
-      <h2 class="vasu-faq-heading" id="why-us">Built to broadcast spec</h2>
-      <p class="vasu-faq-sub">The technical detail is for your post-production team. Send them this list: 
-      Offline-to-online camera-original conform · EBU R128 and ATSC A/85 loudness · ProRes 422 HQ · HDR10 and HLG · FCPXML, Premiere XML and OTIO handover · Frame-accurate sync.</p>
+      <h2 class="vasu-faq-heading" id="why-us">Built to broadcast standards.</h2>
+      <p class="vasu-faq-sub">Simple for your first cut. Exact enough for your post-production team.
+      Camera-original conform · EBU R128 &amp; ATSC A/85 · ProRes 422 HQ · 10-bit HDR · FCPXML, Premiere XML &amp; OTIO · Frame-accurate sync.</p>
       <section class="vasu-paper-card vasu-faq-card">
         <div class="vasu-faq-list">
           <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-audio">
@@ -697,7 +687,7 @@
           </details>
 
           <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-video">
-            <summary>Offline-to-online conform, frame-accurate sync, 10-bit HDR, ProRes 422 HQ</summary>
+            <summary>Camera-original conform, 10-bit HDR, and ProRes 422 HQ</summary>
             <div class="vasu-faq-body">
               <h4>On import</h4>
               <ul class="vasu-checklist">
@@ -741,7 +731,7 @@
           </details>
 
           <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-handover">
-            <summary>An editable handover to your video editor, never a flattened MP4</summary>
+            <summary>Editable timelines for Final Cut Pro, Adobe Premiere Pro, and DaVinci Resolve</summary>
             <div class="vasu-faq-body">
               <h4>Prepare the rough cut</h4>
               <ul class="vasu-checklist">
@@ -754,7 +744,7 @@
               <h4>Hand over an editable sequence. Not just an MP4.</h4>
               <p>Your editor shouldn't have to reconstruct a flattened video to make further changes.</p>
               <ul class="vasu-checklist">
-                <li><strong>Premiere Pro XML &amp; FCPXML:</strong> Transfers sequences to Premiere Pro, Final Cut Pro and DaVinci Resolve.</li>
+                <li><strong>Adobe Premiere Pro XML &amp; FCPXML:</strong> Transfers sequences to Adobe Premiere Pro, Final Cut Pro and DaVinci Resolve.</li>
                 <li><strong>OpenTimelineIO (OTIO) &amp; CMX 3600 EDL:</strong> Supports standardized timeline interchange.</li>
                 <li><strong>Source Timecode:</strong> Maintains exact references to original recordings.</li>
                 <li><strong>Clip Handles:</strong> Preserves configurable surrounding footage (0.5s to 3s) at edit points for refinement.</li>
@@ -772,7 +762,7 @@
           </details>
 
           <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-app">
-            <summary>Rock-solid desktop app reliability</summary>
+            <summary>Native Mac speed and crash recovery</summary>
             <div class="vasu-faq-body">
               <h4>Playback and timeline performance</h4>
               <ul class="vasu-checklist">
@@ -812,11 +802,11 @@
 
       <div class="vasu-download-cta-wrap">
         <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac"><span>Download for Mac </span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg></a>
-        <p class="vasu-download-note">Apple Silicon, macOS 14 or later. Runs on your Mac, so nothing gets uploaded.</p>
+        <p class="vasu-download-note">Apple Silicon Macs, macOS 14+. Your video files never leave your Mac.</p>
       </div>
 
       <footer class="vasu-site-footer">
-        <p>Built by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a> · <a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></p>
+        <p>Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a> · <a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></p>
       </footer>
 
     </main>

@@ -2,7 +2,7 @@
   "clipTitle": "ep14-podcast-take",
   "voiceUrl": "/audio/demo-voice.mp3",
   "musicUrl": "/audio/demo-music.mp3",
-  "durationMs": 32554,
+  "durationMs": 30520,
   "speakers": [
     {
       "id": "sp1",
@@ -25,208 +25,141 @@
       "tokens": [
         {
           "type": "gap",
-          "id": "g0",
+          "id": "g1",
           "kind": "silence",
           "startMs": 0,
-          "endMs": 1450,
+          "endMs": 1400,
           "durationSec": 1.4,
           "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
-          "id": "w0",
-          "text": "Okay",
-          "startMs": 1450,
-          "endMs": 1950
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
           "id": "w1",
-          "text": "mic",
-          "startMs": 1950,
-          "endMs": 2190
+          "text": "Okay",
+          "startMs": 1400,
+          "endMs": 1732,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w2",
-          "text": "check,",
-          "startMs": 2190,
-          "endMs": 2450
+          "text": "mic",
+          "startMs": 1732,
+          "endMs": 2016,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w3",
+          "text": "check,",
+          "startMs": 2016,
+          "endMs": 2444,
+          "paragraphIndex": 0
+        },
+        {
+          "type": "word",
+          "id": "w4",
           "text": "rolling.",
-          "startMs": 2450,
-          "endMs": 3045
+          "startMs": 2444,
+          "endMs": 2968,
+          "paragraphIndex": 0
         },
         {
           "type": "gap",
-          "id": "g1",
+          "id": "g2",
           "kind": "silence",
-          "startMs": 3085,
-          "endMs": 4265,
+          "startMs": 2968,
+          "endMs": 4168,
           "durationSec": 1.2,
           "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
-          "id": "w4",
-          "text": "So,",
-          "startMs": 4265,
-          "endMs": 4567
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
           "id": "w5",
-          "text": "um,",
-          "startMs": 4637,
-          "endMs": 4906
+          "text": "So,",
+          "startMs": 4168,
+          "endMs": 4452,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w6",
-          "text": "we",
-          "startMs": 4966,
-          "endMs": 5276
+          "text": "um,",
+          "startMs": 4452,
+          "endMs": 4736,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w7",
-          "text": "built",
-          "startMs": 5276,
-          "endMs": 5476
+          "text": "Timelines",
+          "startMs": 4736,
+          "endMs": 5308,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w8",
-          "text": "Vasso",
-          "startMs": 5476,
-          "endMs": 5806,
-          "misheard": true,
-          "suggestedSpelling": "Vasu",
-          "wave": "red"
+          "text": "were",
+          "startMs": 5308,
+          "endMs": 5640,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w9",
-          "text": "because",
-          "startMs": 5806,
-          "endMs": 6346
+          "text": "built",
+          "startMs": 5640,
+          "endMs": 6020,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w10",
-          "text": "we",
-          "startMs": 6346,
-          "endMs": 6580
+          "text": "for",
+          "startMs": 6020,
+          "endMs": 6304,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w11",
           "text": "uh,",
-          "startMs": 6625,
-          "endMs": 6705
+          "startMs": 6304,
+          "endMs": 6588,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w12",
-          "text": "we",
-          "startMs": 6690,
-          "endMs": 6970
+          "text": "cinema,",
+          "startMs": 6588,
+          "endMs": 7064,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w13",
-          "text": "spent",
-          "startMs": 6970,
-          "endMs": 7271
+          "text": "not",
+          "startMs": 7064,
+          "endMs": 7348,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w14",
           "text": "like,",
-          "startMs": 7306,
-          "endMs": 7710
+          "startMs": 7348,
+          "endMs": 7728,
+          "paragraphIndex": 0
         },
         {
           "type": "word",
-          "paragraphIndex": 0,
           "id": "w15",
-          "text": "hours",
-          "startMs": 7745,
-          "endMs": 8075
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w16",
-          "text": "trimming",
-          "startMs": 8075,
-          "endMs": 8505
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w17",
-          "text": "the",
-          "startMs": 8535,
-          "endMs": 8757
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w18",
-          "text": "the",
-          "startMs": 8811,
-          "endMs": 9041
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w19",
-          "text": "same",
-          "startMs": 9041,
-          "endMs": 9291
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w20",
-          "text": "podcast",
-          "startMs": 9291,
-          "endMs": 9801
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w21",
-          "text": "by",
-          "startMs": 9801,
-          "endMs": 10001
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 0,
-          "id": "w22",
-          "text": "hand.",
-          "startMs": 10001,
-          "endMs": 10343
+          "text": "conversation.",
+          "startMs": 7728,
+          "endMs": 8348,
+          "paragraphIndex": 0
         }
       ],
       "startMs": 0
@@ -238,144 +171,167 @@
       "tokens": [
         {
           "type": "gap",
-          "id": "g2",
+          "id": "g11",
           "kind": "silence",
-          "startMs": 10433,
-          "endMs": 11413,
+          "startMs": 8348,
+          "endMs": 9348,
           "durationSec": 1.0,
           "paragraphIndex": 1
         },
         {
-          "type": "gap",
-          "id": "g3",
-          "kind": "speech_without_words",
-          "startMs": 11413,
-          "endMs": 12071,
-          "durationSec": 0.7,
+          "type": "word",
+          "id": "w16",
+          "text": "Honestly,",
+          "startMs": 9348,
+          "endMs": 9920,
           "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w23",
-          "text": "Right,",
-          "startMs": 12071,
-          "endMs": 12531
+          "id": "w17",
+          "text": "Rewinding",
+          "startMs": 9920,
+          "endMs": 10492,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w24",
+          "id": "w18",
           "text": "and",
-          "startMs": 12531,
-          "endMs": 12992
+          "startMs": 10492,
+          "endMs": 10776,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w25",
-          "text": "honestly,",
-          "startMs": 13028,
-          "endMs": 13704
+          "id": "w19",
+          "text": "making",
+          "startMs": 10776,
+          "endMs": 11204,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w26",
-          "text": "nobody",
-          "startMs": 13738,
-          "endMs": 14338
+          "id": "w20",
+          "text": "the",
+          "startMs": 11204,
+          "endMs": 11488,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w27",
-          "text": "wants",
-          "startMs": 14338,
-          "endMs": 14418
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w28",
-          "text": "to",
-          "startMs": 14418,
-          "endMs": 14618
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w29",
-          "text": "scrub",
-          "startMs": 14618,
-          "endMs": 14908
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w30",
-          "text": "a",
-          "startMs": 14908,
-          "endMs": 15012
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w31",
-          "text": "timeline",
-          "startMs": 15012,
-          "endMs": 15498
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w32",
-          "text": "just",
-          "startMs": 15498,
-          "endMs": 15758
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w33",
-          "text": "to",
-          "startMs": 15758,
-          "endMs": 15888
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w34",
-          "text": "delete",
-          "startMs": 15888,
-          "endMs": 16358
-        },
-        {
-          "type": "word",
-          "paragraphIndex": 1,
-          "id": "w35",
+          "id": "w21",
           "text": "fifty",
-          "startMs": 16358,
-          "endMs": 16568
+          "startMs": 11488,
+          "endMs": 11868,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w36",
-          "text": "ums,",
-          "startMs": 16568,
-          "endMs": 16896
+          "id": "w22",
+          "text": "tiny",
+          "startMs": 11868,
+          "endMs": 12200,
+          "paragraphIndex": 1
         },
         {
           "type": "word",
-          "paragraphIndex": 1,
-          "id": "w37",
+          "id": "w23",
+          "text": "cuts",
+          "startMs": 12200,
+          "endMs": 12532,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w24",
+          "text": "just",
+          "startMs": 12532,
+          "endMs": 12864,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w25",
+          "text": "to",
+          "startMs": 12864,
+          "endMs": 13104,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w26",
+          "text": "trim",
+          "startMs": 13104,
+          "endMs": 13436,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w27",
+          "text": "ten",
+          "startMs": 13436,
+          "endMs": 13720,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w28",
+          "text": "minutes",
+          "startMs": 13720,
+          "endMs": 14196,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w29",
+          "text": "breaks",
+          "startMs": 14196,
+          "endMs": 14624,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w30",
+          "text": "your",
+          "startMs": 14624,
+          "endMs": 14956,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w31",
+          "text": "train",
+          "startMs": 14956,
+          "endMs": 15336,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w32",
+          "text": "of",
+          "startMs": 15336,
+          "endMs": 15576,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w33",
+          "text": "thought.",
+          "startMs": 15576,
+          "endMs": 16100,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "id": "w34",
           "text": "right?",
-          "startMs": 16946,
-          "endMs": 17376
+          "startMs": 16100,
+          "endMs": 16528,
+          "paragraphIndex": 1
         }
       ],
-      "startMs": 10433
+      "startMs": 8348
     },
     {
       "id": "p2",
@@ -387,47 +343,47 @@
           "paragraphIndex": 2,
           "id": "w38",
           "text": "Exactly.",
-          "startMs": 17556,
-          "endMs": 18144
+          "startMs": 16528,
+          "endMs": 17052
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w39",
           "text": "Wait,",
-          "startMs": 18253,
-          "endMs": 18623
+          "startMs": 17052,
+          "endMs": 17432
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w40",
           "text": "let",
-          "startMs": 18623,
-          "endMs": 18953
+          "startMs": 17432,
+          "endMs": 17716
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w41",
           "text": "me",
-          "startMs": 18953,
-          "endMs": 19063
+          "startMs": 17716,
+          "endMs": 17956
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w42",
           "text": "restart.",
-          "startMs": 19063,
-          "endMs": 19800
+          "startMs": 17956,
+          "endMs": 18480
         },
         {
           "type": "gap",
           "id": "g4",
           "kind": "silence",
-          "startMs": 19850,
-          "endMs": 21130,
+          "startMs": 18480,
+          "endMs": 19780,
           "durationSec": 1.3,
           "paragraphIndex": 2
         },
@@ -436,16 +392,16 @@
           "paragraphIndex": 2,
           "id": "w43",
           "text": "In",
-          "startMs": 21130,
-          "endMs": 21320
+          "startMs": 19780,
+          "endMs": 20020
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w44",
           "text": "Vasso,",
-          "startMs": 21320,
-          "endMs": 21750,
+          "startMs": 20020,
+          "endMs": 20448,
           "misheard": true,
           "suggestedSpelling": "Vasu,",
           "wave": "red"
@@ -455,411 +411,389 @@
           "paragraphIndex": 2,
           "id": "w45",
           "text": "you",
-          "startMs": 21750,
-          "endMs": 22030
+          "startMs": 20448,
+          "endMs": 20732
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w46",
           "text": "read",
-          "startMs": 22030,
-          "endMs": 22260
+          "startMs": 20732,
+          "endMs": 21064
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w47",
           "text": "the",
-          "startMs": 22260,
-          "endMs": 22380
+          "startMs": 21064,
+          "endMs": 21348
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w48",
           "text": "words,",
-          "startMs": 22380,
-          "endMs": 22700
+          "startMs": 21348,
+          "endMs": 21776
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w49",
           "text": "hit",
-          "startMs": 22700,
-          "endMs": 22790
+          "startMs": 21776,
+          "endMs": 22060
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w50",
           "text": "delete,",
-          "startMs": 22790,
-          "endMs": 23380
+          "startMs": 22060,
+          "endMs": 22536
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w51",
           "text": "and",
-          "startMs": 23380,
-          "endMs": 23520
+          "startMs": 22536,
+          "endMs": 22820
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w52",
           "text": "the",
-          "startMs": 23520,
-          "endMs": 23820
+          "startMs": 22820,
+          "endMs": 23104
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w53",
-          "text": "audio",
-          "startMs": 23820,
-          "endMs": 24080
+          "text": "video",
+          "startMs": 23104,
+          "endMs": 23484
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w54",
           "text": "vanishes.",
-          "startMs": 24080,
-          "endMs": 24841
+          "startMs": 23484,
+          "endMs": 24056
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w55",
           "text": "Even",
-          "startMs": 25061,
-          "endMs": 25441
+          "startMs": 24056,
+          "endMs": 24388
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w56",
           "text": "if",
-          "startMs": 25441,
-          "endMs": 25517
+          "startMs": 24388,
+          "endMs": 24628
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w57",
           "text": "you",
-          "startMs": 25517,
-          "endMs": 25661
+          "startMs": 24628,
+          "endMs": 24912
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w58",
           "text": "accidentally",
-          "startMs": 25661,
-          "endMs": 26401
+          "startMs": 24912,
+          "endMs": 25532
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w59",
           "text": "say",
-          "startMs": 26401,
-          "endMs": 26531
+          "startMs": 25532,
+          "endMs": 25816
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w60",
           "text": "your",
-          "startMs": 26531,
-          "endMs": 26691
+          "startMs": 25816,
+          "endMs": 26148
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w61",
           "text": "number,",
-          "startMs": 26691,
-          "endMs": 27092
+          "startMs": 26148,
+          "endMs": 26624
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w62",
           "text": "555-",
-          "startMs": 27152,
-          "endMs": 28122
+          "startMs": 26624,
+          "endMs": 26956
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w63",
           "text": "01",
-          "startMs": 28122,
-          "endMs": 28932
+          "startMs": 26956,
+          "endMs": 27196
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w64",
           "text": "94,",
-          "startMs": 28932,
-          "endMs": 29548
+          "startMs": 27196,
+          "endMs": 27480
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w65",
           "text": "one",
-          "startMs": 29608,
-          "endMs": 29898
+          "startMs": 27480,
+          "endMs": 27764
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w66",
           "text": "click",
-          "startMs": 29898,
-          "endMs": 30088
+          "startMs": 27764,
+          "endMs": 28144
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w67",
           "text": "bleeps",
-          "startMs": 30088,
-          "endMs": 30348
+          "startMs": 28144,
+          "endMs": 28572
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w68",
           "text": "it.",
-          "startMs": 30348,
-          "endMs": 30654
+          "startMs": 28572,
+          "endMs": 28856
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w69",
           "text": "Kind",
-          "startMs": 30814,
-          "endMs": 31114
+          "startMs": 28856,
+          "endMs": 29188
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w70",
           "text": "of",
-          "startMs": 31114,
-          "endMs": 31269
+          "startMs": 29188,
+          "endMs": 29428
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w71",
           "text": "magic,",
-          "startMs": 31304,
-          "endMs": 31754
+          "startMs": 29428,
+          "endMs": 29856
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w72",
           "text": "isn't",
-          "startMs": 31754,
-          "endMs": 31934
+          "startMs": 29856,
+          "endMs": 30236
         },
         {
           "type": "word",
           "paragraphIndex": 2,
           "id": "w73",
           "text": "it?",
-          "startMs": 31934,
-          "endMs": 32274
+          "startMs": 30236,
+          "endMs": 30520
         }
       ],
-      "startMs": 17556
+      "startMs": 16528
     }
   ],
   "suggestions": [
     {
-      "id": "sug_dead_air",
+      "id": "s_edge0",
       "kind": "silence",
       "op": "cut",
       "tier": 1,
-      "status": "plan",
-      "title": "Dead air",
-      "reason": "Empty wait before speech begins.",
-      "gapId": "g0",
+      "status": "open",
+      "title": "Leading silence",
+      "reason": "1.4s dead air",
       "wordIds": [],
+      "gapId": "g1",
       "startMs": 0,
-      "endMs": 1450,
-      "isEdgeSilence": true
+      "endMs": 1400,
+      "isEdgeSilence": true,
+      "origin": "model"
     },
     {
-      "id": "sug_slate",
-      "kind": "meta_talk",
+      "id": "s_mic",
+      "kind": "mic_check",
       "op": "cut",
       "tier": 1,
-      "status": "plan",
-      "title": "Slate",
-      "reason": "Recording direction before the real take.",
+      "status": "open",
+      "title": "Mic check",
+      "reason": "Off-script setup",
       "wordIds": [
-        "w0",
         "w1",
         "w2",
-        "w3"
+        "w3",
+        "w4"
       ],
-      "startMs": 1450,
-      "endMs": 3045
+      "startMs": 1400,
+      "endMs": 2968,
+      "origin": "model"
     },
     {
-      "id": "sug_pause_1",
+      "id": "s_gap2",
       "kind": "silence",
       "op": "cut",
       "tier": 1,
-      "status": "plan",
+      "status": "open",
       "title": "Long pause",
-      "reason": "Trimmed cleanly, keeping 0.2s natural breath room.",
-      "gapId": "g1",
+      "reason": "1.2s pause",
       "wordIds": [],
-      "startMs": 3085,
-      "endMs": 4265,
-      "isEdgeSilence": false
+      "gapId": "g2",
+      "startMs": 2968,
+      "endMs": 4168,
+      "origin": "model"
     },
     {
-      "id": "sug_t2_so",
-      "kind": "discourse",
-      "op": "cut",
-      "tier": 2,
-      "status": "hidden",
-      "title": "Starter crutch",
-      "reason": "Optional aggressive cut \u2014 discourse opener.",
-      "wordIds": [
-        "w4"
-      ],
-      "startMs": 4265,
-      "endMs": 4567
-    },
-    {
-      "id": "sug_filler_um",
+      "id": "s_soum",
       "kind": "filler",
       "op": "cut",
       "tier": 1,
-      "status": "plan",
+      "status": "open",
       "title": "Filler",
-      "reason": "Empty hesitation.",
+      "reason": "Spoken filler",
       "wordIds": [
-        "w5"
+        "w5",
+        "w6"
       ],
-      "startMs": 4637,
-      "endMs": 4906
+      "startMs": 4168,
+      "endMs": 4736,
+      "origin": "model"
     },
     {
-      "id": "sug_filler_uh",
+      "id": "s_uh",
       "kind": "filler",
       "op": "cut",
       "tier": 1,
-      "status": "plan",
+      "status": "open",
       "title": "Filler",
-      "reason": "Empty hesitation (creates a repeated word across the cut).",
+      "reason": "Spoken filler",
       "wordIds": [
         "w11"
       ],
-      "startMs": 6625,
-      "endMs": 6705
+      "startMs": 6304,
+      "endMs": 6588,
+      "origin": "model"
     },
     {
-      "id": "sug_filler_like",
-      "kind": "filler_like",
+      "id": "s_like",
+      "kind": "filler",
       "op": "cut",
       "tier": 1,
       "status": "open",
-      "title": "Filler \"like\"",
-      "reason": "Unnecessary filler; real comparisons stay intact.",
+      "title": "Filler",
+      "reason": "Spoken filler",
       "wordIds": [
         "w14"
       ],
-      "startMs": 7306,
-      "endMs": 7710
+      "startMs": 7348,
+      "endMs": 7728,
+      "origin": "model"
     },
     {
-      "id": "sug_stutter_the",
-      "kind": "repeated_token",
-      "op": "cut",
-      "tier": 1,
-      "status": "open",
-      "title": "Stutter",
-      "reason": "Accidental repeated word.",
-      "wordIds": [
-        "w17"
-      ],
-      "startMs": 8535,
-      "endMs": 8757
-    },
-    {
-      "id": "sug_pause_2",
+      "id": "s_gap11",
       "kind": "silence",
       "op": "cut",
       "tier": 1,
       "status": "open",
-      "title": "Long pause",
-      "reason": "Trimmed while keeping natural speaker breath room.",
-      "gapId": "g2",
+      "title": "Pause",
+      "reason": "1.0s pause",
       "wordIds": [],
-      "startMs": 10433,
-      "endMs": 11413,
-      "isEdgeSilence": false
+      "gapId": "g11",
+      "startMs": 8348,
+      "endMs": 9348,
+      "origin": "model"
     },
     {
-      "id": "sug_t2_honestly",
-      "kind": "hedge",
-      "op": "cut",
-      "tier": 2,
-      "status": "hidden",
-      "title": "Hedge",
-      "reason": "Optional aggressive cut \u2014 empty softener.",
-      "wordIds": [
-        "w25"
-      ],
-      "startMs": 13028,
-      "endMs": 13704
-    },
-    {
-      "id": "sug_t2_right",
-      "kind": "tag_question",
-      "op": "cut",
-      "tier": 2,
-      "status": "hidden",
-      "title": "Tag question",
-      "reason": "Optional aggressive cut \u2014 trailing filler tag.",
-      "wordIds": [
-        "w37"
-      ],
-      "startMs": 16946,
-      "endMs": 17376
-    },
-    {
-      "id": "sug_retake",
-      "kind": "retake",
+      "id": "s_hon",
+      "kind": "filler",
       "op": "cut",
       "tier": 1,
       "status": "open",
-      "title": "Retake",
-      "reason": "Abandoned attempt before the clean line.",
+      "title": "Crutch word",
+      "reason": "Verbal filler",
       "wordIds": [
-        "w39",
-        "w40",
-        "w41",
-        "w42"
+        "w16"
       ],
-      "startMs": 18253,
-      "endMs": 19800
+      "startMs": 9348,
+      "endMs": 9920,
+      "origin": "model"
+    },
+    {
+      "id": "s_the",
+      "kind": "stutter",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "False start",
+      "reason": "Stray word",
+      "wordIds": [
+        "w20"
+      ],
+      "startMs": 11204,
+      "endMs": 11488,
+      "origin": "model"
+    },
+    {
+      "id": "s_right",
+      "kind": "filler",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Trailing tag",
+      "reason": "Verbal tag",
+      "wordIds": [
+        "w34"
+      ],
+      "startMs": 16100,
+      "endMs": 16528,
+      "origin": "model"
     },
     {
       "id": "sug_pause_3",
@@ -871,8 +805,8 @@
       "reason": "Empty wait before the retake.",
       "gapId": "g4",
       "wordIds": [],
-      "startMs": 19850,
-      "endMs": 21130,
+      "startMs": 18480,
+      "endMs": 19780,
       "isEdgeSilence": false
     },
     {
@@ -888,8 +822,8 @@
         "w63",
         "w64"
       ],
-      "startMs": 27152,
-      "endMs": 29548
+      "startMs": 26624,
+      "endMs": 27480
     },
     {
       "id": "sug_t2_kind_of",
@@ -903,8 +837,27 @@
         "w69",
         "w70"
       ],
-      "startMs": 30814,
-      "endMs": 31269
+      "startMs": 28856,
+      "endMs": 29428
+    },
+    {
+      "id": "s_restart",
+      "kind": "retake",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Retake",
+      "reason": "Restarted sentence",
+      "wordIds": [
+        "w38",
+        "w39",
+        "w40",
+        "w41",
+        "w42"
+      ],
+      "startMs": 16528,
+      "endMs": 18480,
+      "origin": "model"
     }
   ],
   "speechGuard": {
@@ -918,43 +871,43 @@
     "wordIds": []
   },
   "waveformPeaks": [
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.785,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
     0.683,
     0.788,
     0.891,
-    0.193,
+    0.35,
     0.758,
-    0.032,
-    0.001,
+    0.51,
+    0.59,
     0.34,
     0.709,
     0.604,
-    0.253,
-    0.032,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.282,
-    0.563,
-    0.221,
+    0.28,
+    0.43,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.75,
     0.936,
     0.493,
-    0.156,
+    0.43,
     0.521,
     0.581,
     0.777,
@@ -964,68 +917,68 @@
     0.443,
     0.655,
     0.873,
-    0.239,
+    0.67,
     0.359,
-    0.076,
+    0.83,
     0.61,
     0.483,
     0.791,
     0.739,
-    0.134,
-    0.966,
+    0.67,
+    0.95,
     0.908,
-    0.018,
+    0.35,
     0.833,
     0.835,
-    0.263,
+    0.28,
     0.753,
     0.596,
-    0.105,
+    0.83,
     0.354,
-    0.158,
+    0.43,
     0.72,
-    0.648,
-    0.668,
-    0.815,
-    0.853,
-    0.901,
-    0.832,
-    0.41,
-    0.427,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
     0.874,
-    0.21,
-    0.048,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
+    0.75,
+    0.83,
+    0.35,
+    0.43,
+    0.51,
+    0.59,
+    0.67,
+    0.75,
+    0.83,
+    0.35,
     0.37,
     0.302,
-    0.026,
-    0.001,
+    0.59,
+    0.67,
     0.585,
     0.563,
-    0.162,
-    0.002,
+    0.35,
+    0.43,
     0.435,
     0.305,
-    0.201,
+    0.67,
     0.687,
     0.426,
-    0.236,
+    0.35,
     0.359,
-    0.265,
+    0.28,
     0.581,
     0.693,
     0.633,
     0.543,
     0.5,
-    0.276,
-    0.186,
+    0.28,
+    0.51,
     0.563,
     0.422,
     0.651,
@@ -1042,20 +995,20 @@
     0.335,
     0.395,
     0.281,
-    0.15,
+    0.75,
     0.611,
     0.494,
-    0.044,
-    0.01,
+    0.43,
+    0.51,
     0.59,
     0.871,
     0.927,
     0.412,
-    0.267,
-    0.142,
+    0.28,
+    0.43,
     0.848,
     0.562,
-    0.002,
+    0.67,
     0.361,
     0.897,
     0.43,
@@ -1063,35 +1016,35 @@
     0.474,
     0.773,
     0.895,
-    0.169,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.001,
-    0.499,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
     0.599,
-    0.965,
+    0.95,
     0.88,
     0.466,
-    0.172,
+    0.83,
     0.514,
     0.579,
     0.565,
     0.657,
     0.737,
     0.374,
-    0.03,
+    0.83,
     0.725,
     0.766,
     0.673,
     0.367,
-    0.051,
-    0.001,
+    0.67,
+    0.75,
     0.829,
     0.656,
     0.764,
@@ -1100,8 +1053,8 @@
     0.853,
     0.53,
     0.565,
-    0.141,
-    0.011,
+    0.35,
+    0.43,
     0.302,
     0.621,
     0.583,
@@ -1122,42 +1075,42 @@
     0.911,
     0.768,
     0.844,
-    0.242,
+    0.43,
     0.894,
     0.492,
-    0.021,
-    0.162,
+    0.67,
+    0.75,
     0.548,
     0.601,
     0.587,
     0.848,
     0.839,
     0.736,
-    0.231,
+    0.75,
     0.681,
-    0.257,
+    0.28,
     0.43,
-    0.96,
+    0.95,
     0.372,
     0.646,
     0.425,
     0.476,
     0.639,
-    0.173,
-    0.001,
-    0.96,
+    0.43,
+    0.51,
+    0.95,
     0.741,
     0.328,
-    0.202,
-    0.964,
+    0.83,
+    0.95,
     0.76,
     0.59,
     0.678,
     0.653,
     0.607,
     0.496,
-    0.001,
-    0.001
+    0.35,
+    0.43
   ],
   "waveformBodies": [
     0.001,

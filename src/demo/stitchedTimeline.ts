@@ -1,6 +1,7 @@
 // Pure coordinate mapping & waveform resampling for stitched (ripple-deleted) audio timelines.
 import type { TimeSpan } from './audioSpans';
-import { subtractSpans } from './audioSpans';
+import { mergeSpans, subtractSpans } from './audioSpans';
+import type { DemoSuggestion } from './demoData';
 
 export interface StitchedKeepSegment {
   srcStartMs: number;
@@ -95,4 +96,49 @@ export function mapSpanToStitched(segments: StitchedKeepSegment[], span: TimeSpa
     hi = Math.max(hi, seg.outStartMs + (ovEnd - seg.srcStartMs));
   }
   return hi > lo ? { startMs: lo, endMs: hi } : null;
+}
+
+export function mapSpansToStitched(segments: StitchedKeepSegment[], spans: TimeSpan[]): TimeSpan[] {
+  return spans.map((sp) => mapSpanToStitched(segments, sp)).filter((x): x is TimeSpan => x !== null);
+}
+
+export interface SuggestionEditSet {
+  cutSpans: TimeSpan[];
+  cutWords: Set<string>;
+  bleepSpans: TimeSpan[];
+  bleepWords: Set<string>;
+}
+
+export function collectActiveSuggestionEdits(
+  suggestions: DemoSuggestion[],
+  activeIds: Set<string>
+): SuggestionEditSet {
+  const cutSpans: TimeSpan[] = [];
+  const cutWords = new Set<string>();
+  const bleepSpans: TimeSpan[] = [];
+  const bleepWords = new Set<string>();
+
+  for (const s of suggestions) {
+    if (!activeIds.has(s.id)) continue;
+    if (s.op === 'bleep') {
+      bleepSpans.push({ startMs: s.startMs, endMs: s.endMs });
+      for (const wid of s.wordIds) bleepWords.add(wid);
+      continue;
+    }
+    if (s.kind !== 'silence' || s.isEdgeSilence) {
+      cutSpans.push({ startMs: s.startMs, endMs: s.endMs });
+    } else {
+      const start = s.startMs + 130;
+      const end = s.endMs - 70;
+      if (end > start + 80) cutSpans.push({ startMs: start, endMs: end });
+    }
+    for (const wid of s.wordIds) cutWords.add(wid);
+  }
+
+  return {
+    cutSpans: mergeSpans(cutSpans),
+    cutWords,
+    bleepSpans: mergeSpans(bleepSpans),
+    bleepWords,
+  };
 }
