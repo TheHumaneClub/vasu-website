@@ -203,10 +203,11 @@
     .vasu-fold-sub {
       margin: 0 auto !important;
       max-width: 740px;
-      font-size: 17px !important;
-      line-height: 1.5 !important;
+      font-family: var(--font-sans) !important;
+      font-size: 16.5px !important;
+      line-height: 1.62 !important;
       font-weight: 500 !important;
-      color: #000000 !important;
+      color: #101D30 !important;
       text-wrap: balance;
     }
 
@@ -257,21 +258,23 @@
       text-wrap: balance;
     }
 
-    .vasu-faq-sub {
-      font-weight: 500 !important;
-      max-width: 660px;
-      margin-left: auto !important;
-      margin-right: auto !important;
-      text-align: center !important;
-      text-wrap: balance;
-    }
-
+    .vasu-fold-sub,
+    .vasu-essay .vasu-faq-sub,
+    .vasu-faq-sub,
     .vasu-wallet-quote {
+      font-family: var(--font-sans) !important;
       font-size: 16.5px !important;
       line-height: 1.62 !important;
       font-weight: 500 !important;
       color: #101D30 !important;
       text-wrap: balance;
+    }
+
+    .vasu-faq-sub {
+      max-width: 680px;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      text-align: center !important;
     }
 
     .vasu-download-note,
@@ -575,43 +578,72 @@
     <main class="vasu-pricing-stack vasu-essay">
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
-      <h2 class="vasu-faq-heading" id="vasu-learns">Show Vasu. Repeat. Vasu learns.</h2>
-      <div class="vasu-wallet-grid">
-        <div class="vasu-wallet-item">
-          <p class="vasu-wallet-quote">
-            Every cut you keep or reject teaches Vasu your taste. <mark class="vasu-wallet-mark">Every video takes less work than the last.</mark>
-          </p>
+      <span class="tb-coming-pill">Coming soon</span>
+      <h2 class="vasu-faq-heading" id="vasu-learns">Every video takes less work than the last.</h2>
+      <p class="vasu-faq-sub">Vasu learns like a child. Watches what you repeat. Does it herself.</p>
+      <div class="tb-learn-card" role="region" aria-label="How Vasu learns across your videos">
+        <div class="tb-learn-row">
+          <span class="tb-learn-ep">Video 1</span>
+          <div class="tb-learn-track" aria-hidden="true">
+            <span class="tb-learn-vasu" style="width: 55%;"></span>
+            <span class="tb-learn-you" style="width: 45%;"></span>
+          </div>
+          <span class="tb-learn-stat"><strong>55%</strong> Vasu</span>
         </div>
-        <div class="vasu-wallet-item">
-          <p class="vasu-wallet-quote">
-            Fix a name or spelling once. <mark class="vasu-wallet-mark">Vasu remembers it across every future video.</mark>
-          </p>
+        <div class="tb-learn-row">
+          <span class="tb-learn-ep">Video 5</span>
+          <div class="tb-learn-track" aria-hidden="true">
+            <span class="tb-learn-vasu" style="width: 82%;"></span>
+            <span class="tb-learn-you" style="width: 18%;"></span>
+          </div>
+          <span class="tb-learn-stat"><strong>82%</strong> Vasu</span>
         </div>
-        <div class="vasu-wallet-item">
-          <p class="vasu-wallet-quote">
-            Keep your natural pauses or cut tight. <mark class="vasu-wallet-mark">Your pacing, never a generic template.</mark>
-          </p>
+        <div class="tb-learn-row">
+          <span class="tb-learn-ep">Video 10</span>
+          <div class="tb-learn-track" aria-hidden="true">
+            <span class="tb-learn-vasu" style="width: 96%;"></span>
+            <span class="tb-learn-you" style="width: 4%;"></span>
+          </div>
+          <span class="tb-learn-stat"><strong>96%</strong> Vasu</span>
+        </div>
+        <div class="tb-learn-legend">
+          <span><i class="is-vasu"></i> Done by Vasu</span>
+          <span><i class="is-you"></i> Your manual edits</span>
+        </div>
+      </div>
+      <div class="tb-learn-levels">
+        <div class="tb-learn-level">
+          <h3>Smart blank slate</h3>
+          <p>Learns across every user's videos.</p>
+        </div>
+        <div class="tb-learn-level">
+          <h3>Your taste</h3>
+          <p>Learns across every video you edit.</p>
+        </div>
+        <div class="tb-learn-level">
+          <h3>Your series <span class="tb-level-badge">sharpest</span></h3>
+          <p>Tuned to one show's voice and pace.</p>
         </div>
       </div>
 
       <div class="vasu-divider" aria-hidden="true"><span class="vasu-divider-mark"></span></div>
 
-      <h2 class="vasu-faq-heading" id="easy-on-the-wallet">Built for real footage. Runs on your Mac.</h2>
+      <h2 class="vasu-faq-heading" id="easy-on-the-wallet">Forward-looking yet pragmatic.</h2>
       <div class="vasu-wallet-grid">
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            Raw video runs into gigabytes. <mark class="vasu-wallet-mark">Vasu runs natively on the Mac you already own.</mark>
+            <mark class="vasu-wallet-mark">Zero video uploads.</mark> Raw projects run into gigabytes, slow and costly to upload. Vasu processes footage locally on your Mac.
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            Routine cuts and cleanup run locally. <mark class="vasu-wallet-mark">Vasu uses AI only when you ask.</mark>
+            <mark class="vasu-wallet-mark">AI only where it counts.</mark> Once Vasu learns your editing preferences, routine cuts run locally on your rules, not on paid tokens.
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">See the exact cost in the window</mark>, with spending limits built in.
-            </p>
+            <mark class="vasu-wallet-mark">Transparent costs, no surprise bills.</mark> Every job shows its exact cost and token usage up front, with built-in spending limits.
+          </p>
         </div>
       </div>
 

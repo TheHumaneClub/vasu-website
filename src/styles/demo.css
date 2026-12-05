@@ -98,16 +98,7 @@
     0 10px 24px -6px rgba(10, 32, 72, 0.14),
     0 2px 6px rgba(10, 32, 72, 0.06);
   overflow: hidden;
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.tb-box:hover {
-  transform: translateY(-3px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 1),
-    0 34px 68px -12px rgba(10, 32, 72, 0.28),
-    0 14px 28px -6px rgba(10, 32, 72, 0.16),
-    0 3px 8px rgba(10, 32, 72, 0.08);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .tb-box-final {
@@ -375,16 +366,6 @@
     0 28px 60px -12px rgba(10, 32, 72, 0.24),
     0 10px 24px -6px rgba(10, 32, 72, 0.14),
     0 2px 6px rgba(10, 32, 72, 0.06);
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
-}
-
-.tb-export-card:hover {
-  transform: translateY(-3px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 1),
-    0 34px 68px -12px rgba(10, 32, 72, 0.28),
-    0 14px 28px -6px rgba(10, 32, 72, 0.16),
-    0 3px 8px rgba(10, 32, 72, 0.08);
 }
 
 .tb-export-top {
@@ -415,6 +396,185 @@
   height: 44px;
   border-radius: 10px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+}
+
+/* Slice 2: "Vasu learns" Manual Work Meter Card */
+.tb-coming-pill {
+  display: inline-block;
+  margin: 0 auto 10px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(0, 113, 227, 0.1);
+  color: #0071E3;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.is-dark-sunlight .tb-coming-pill {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7DD3FC;
+}
+
+.tb-learn-card {
+  width: min(760px, 100%);
+  margin: 24px auto 8px;
+  padding: 26px 28px 22px;
+  border-radius: 18px;
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 28px 60px -12px rgba(10, 32, 72, 0.2),
+    0 10px 24px -6px rgba(10, 32, 72, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tb-learn-row {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr) 86px;
+  align-items: center;
+  gap: 16px;
+}
+
+.tb-learn-ep {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  color: #000000;
+  font-variant-numeric: tabular-nums;
+}
+
+.tb-learn-track {
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  display: flex;
+  gap: 3px;
+  background: transparent;
+}
+
+.tb-learn-vasu {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0A84FF 0%, #0071E3 100%);
+}
+
+.tb-learn-you {
+  height: 100%;
+  border-radius: 999px;
+  background: #E2E8F0;
+}
+
+.tb-learn-stat {
+  text-align: right;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #000000;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tb-learn-stat strong {
+  font-weight: 800;
+}
+
+.tb-learn-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  padding-top: 6px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.tb-learn-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tb-learn-legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+}
+
+.tb-learn-legend i.is-vasu { background: #0071E3; }
+.tb-learn-legend i.is-you { background: #CBD5E1; }
+
+.is-dark-sunlight .tb-learn-card {
+  background: rgba(14, 24, 42, 0.82);
+  border-color: rgba(168, 212, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(200, 228, 255, 0.1), 0 24px 56px -14px rgba(0, 0, 0, 0.6);
+}
+.is-dark-sunlight .tb-learn-ep,
+.is-dark-sunlight .tb-learn-stat { color: #F4F8FF; }
+.is-dark-sunlight .tb-learn-you { background: rgba(148, 163, 184, 0.25); }
+.is-dark-sunlight .tb-learn-legend { color: #94A3B8; }
+
+.tb-learn-levels {
+  width: min(760px, 100%);
+  margin: 22px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.tb-learn-level h3 {
+  margin: 0 0 6px !important;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-sans);
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.015em;
+  color: #000000 !important;
+}
+
+.tb-level-badge {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(0, 113, 227, 0.1);
+  color: #0071E3;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.is-dark-sunlight .tb-level-badge {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7DD3FC;
+}
+
+.tb-learn-level p {
+  margin: 0 !important;
+  font-family: var(--font-sans);
+  font-size: 13.5px !important;
+  line-height: 1.52 !important;
+  font-weight: 400 !important;
+  color: #000000 !important;
+}
+
+.is-dark-sunlight .tb-learn-level h3 { color: #F4F8FF !important; }
+.is-dark-sunlight .tb-learn-level p { color: #DCE7F5 !important; }
+
+@media (max-width: 720px) {
+  .tb-learn-levels {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
 }
 
 .tb-export-title {
