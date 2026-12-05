@@ -7,7 +7,6 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         features: resolve(__dirname, 'features.html'),
-        index2: resolve(__dirname, 'index2.html'),
       },
     },
   },
