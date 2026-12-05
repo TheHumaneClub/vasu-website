@@ -385,29 +385,34 @@ function mountFloatingControls(): void {
   const wrap = document.createElement('div');
   wrap.className = 'vasu-floating-actions';
 
+  const group = document.createElement('div');
+  group.className = 'vasu-sun-group';
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', 'Sunlight controls');
+
   const modeBtn = document.createElement('button');
   modeBtn.type = 'button';
-  modeBtn.className = 'vasu-float-pill';
+  modeBtn.className = 'vasu-sun-group-btn vasu-sun-icon-btn';
   modeBtn.setAttribute('aria-label', 'Switch Day and Night');
   modeBtn.title = 'Day / Night (D)';
-  modeBtn.textContent = hourToDark(dayState.hour) > 0.5 ? '☀ Day' : '☾ Night';
+  modeBtn.textContent = hourToDark(dayState.hour) > 0.5 ? '☀' : '☾';
   modeBtn.addEventListener('click', toggleDayNight);
 
   const dayBtn = document.createElement('button');
   dayBtn.type = 'button';
-  dayBtn.className = 'vasu-float-pill';
+  dayBtn.className = 'vasu-sun-group-btn';
   dayBtn.setAttribute('aria-label', 'Play 24-hour sun timelapse');
-  dayBtn.title = 'Play Day (P)';
+  dayBtn.title = 'Play 24h timelapse (P)';
   dayBtn.setAttribute('aria-pressed', 'false');
-  dayBtn.textContent = hasUrlHour ? `▶ ${formatHour(dayState.hour)}` : '▶ Play Day';
+  dayBtn.textContent = hasUrlHour ? `▶ ${formatHour(dayState.hour)}` : '▶';
   dayBtn.addEventListener('click', togglePlayDay);
 
   window.addEventListener('vasu:sun-state', (ev: Event) => {
     const { playing, paused, hour } = (ev as CustomEvent<DayState>).detail;
     dayBtn.setAttribute('aria-pressed', String(playing));
     const clock = formatHour(hour);
-    dayBtn.textContent = playing ? `⏸ ${clock}` : paused ? `▶ ${clock}` : '▶ Play Day';
-    modeBtn.textContent = hourToDark(hour) > 0.5 ? '☀ Day' : '☾ Night';
+    dayBtn.textContent = playing ? `⏸ ${clock}` : paused ? `▶ ${clock}` : '▶';
+    modeBtn.textContent = hourToDark(hour) > 0.5 ? '☀' : '☾';
   });
 
   window.addEventListener('keydown', (e: KeyboardEvent) => {
@@ -431,7 +436,8 @@ function mountFloatingControls(): void {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  wrap.append(modeBtn, dayBtn, topBtn);
+  group.append(modeBtn, dayBtn);
+  wrap.append(group, topBtn);
   document.body.append(wrap);
 
   const sync = (): void => {

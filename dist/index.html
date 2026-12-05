@@ -369,10 +369,10 @@
       padding: 4px 14px 14px;
     }
 
-    /* macOS 26 Liquid Glass floating pills */
-    .vasu-float-pill,
+    /* macOS 26 Liquid Glass floating button group & scroll pill */
+    .vasu-sun-group,
     .vasu-scroll-top {
-      background: rgba(255, 255, 255, 0.68) !important;
+      background: rgba(255, 255, 255, 0.72) !important;
       backdrop-filter: blur(22px) saturate(1.7);
       -webkit-backdrop-filter: blur(22px) saturate(1.7);
       color: #0A1E38 !important;
@@ -380,10 +380,43 @@
       box-shadow:
         0 0 0 1px rgba(12, 52, 110, 0.08),
         0 10px 28px -8px rgba(12, 52, 110, 0.16) !important;
-      transition: transform 0.16s ease, background 0.16s ease !important;
     }
 
-    .vasu-float-pill:hover,
+    .vasu-sun-group {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .vasu-sun-group-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: inherit;
+      font: 600 13px/1 var(--font-sans);
+      padding: 8px 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background 0.15s ease;
+    }
+
+    .vasu-sun-icon-btn {
+      font-size: 14px;
+      padding: 8px 11px 8px 13px;
+    }
+
+    .vasu-sun-group-btn + .vasu-sun-group-btn {
+      border-left: 1px solid rgba(12, 52, 110, 0.10);
+    }
+
+    .vasu-sun-group-btn:hover {
+      background: rgba(10, 132, 255, 0.08);
+    }
+
     .vasu-scroll-top:hover {
       background: rgba(255, 255, 255, 0.86) !important;
       transform: translateY(-1px);
@@ -458,12 +491,20 @@
       background: rgba(20, 36, 62, 0.55);
     }
 
-    .is-dark-sunlight .vasu-float-pill,
+    .is-dark-sunlight .vasu-sun-group,
     .is-dark-sunlight .vasu-scroll-top {
       background: rgba(14, 24, 42, 0.72) !important;
       color: #E6F0FF !important;
       border-color: rgba(168, 212, 255, 0.18) !important;
       box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.60) !important;
+    }
+
+    .is-dark-sunlight .vasu-sun-group-btn + .vasu-sun-group-btn {
+      border-left-color: rgba(168, 212, 255, 0.14);
+    }
+
+    .is-dark-sunlight .vasu-sun-group-btn:hover {
+      background: rgba(168, 212, 255, 0.10);
     }
 
     .is-dark-sunlight .vasu-divider::before {
@@ -480,7 +521,7 @@
     }
   </style>
   <script type="module" crossorigin src="/assets/vasu-CcU4AP_d.js"></script>
-  <script type="module" crossorigin src="/assets/sunlightBackground-cjaByg3m.js"></script>
+  <script type="module" crossorigin src="/assets/sunlightBackground-BpwiOYpE.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/vasu-DQcoqIn1.css">
 </head>
 <body>
