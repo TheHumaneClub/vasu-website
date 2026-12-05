@@ -25,185 +25,10 @@
       if (h < 6.0 || h >= 18.75) document.documentElement.classList.add('is-dark-sunlight');
     })();
   </script>
-  <style>
-    :root {
-      --sun-dark: 0;
-      --sun-shadow-x: -10px;
-      --sun-shadow-y: 20px;
-    }
-
-    html, body {
-      background: #FFFFFF !important;
-      color: #0A192F !important;
-      transition: background-color 0.35s ease, color 0.35s ease;
-    }
-
-    html.is-dark-sunlight,
-    html.is-dark-sunlight body,
-    body.is-dark-sunlight {
-      background: #050B16 !important;
-      color: #F4F8FF !important;
-    }
-
-    #sunlight-canvas {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: 0;
-      pointer-events: none;
-      display: block;
-      opacity: 0;
-      transition: opacity 0.35s ease;
-    }
-
-    #sunlight-canvas.is-ready { opacity: 1; }
-
-    .vasu-stage {
-      position: relative;
-      z-index: 1;
-      padding-top: 14px !important;
-    }
-
-    .vasu-top-bar {
-      width: min(1240px, calc(100vw - 40px));
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin: 0 auto 14px;
-    }
-
-    .vasu-top-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: #091322;
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-    }
-
-    .vasu-top-brand img {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      box-shadow: 0 0 0 1px rgba(10, 30, 62, 0.08), 0 6px 18px -4px rgba(10, 42, 92, 0.16);
-    }
-
-    .vasu-fold-head {
-      width: min(760px, calc(100vw - 36px));
-      margin: 8px auto 28px;
-      text-align: center;
-    }
-
-    .vasu-fold-title {
-      font-size: clamp(32px, 3.6vw, 44px) !important;
-      line-height: 1.08 !important;
-      letter-spacing: -0.036em !important;
-      font-weight: 800;
-      color: #091322;
-      margin: 0 0 10px !important;
-      text-wrap: balance;
-    }
-
-    .vasu-fold-sub {
-      margin: 0 auto !important;
-      max-width: 560px;
-      font-size: 16.5px !important;
-      line-height: 1.5 !important;
-      font-weight: 500 !important;
-      color: #475569 !important;
-      text-wrap: balance;
-    }
-
-    .vasu-download-btn {
-      position: relative;
-      border-radius: 999px !important;
-      background: linear-gradient(180deg, #0A84FF 0%, #0071E3 100%) !important;
-      color: #FFFFFF !important;
-      text-shadow: none !important;
-      border: 1px solid rgba(0, 102, 204, 0.35) !important;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.32),
-        0 14px 32px -10px rgba(0, 113, 227, 0.48),
-        0 2px 6px rgba(0, 74, 156, 0.14) !important;
-      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, background 0.18s ease !important;
-    }
-
-    .vasu-download-btn-sm {
-      padding: 10px 20px !important;
-      font-size: 14.5px !important;
-      gap: 7px !important;
-    }
-
-    .vasu-download-btn:hover {
-      background: linear-gradient(180deg, #1E90FF 0%, #0077ED 100%) !important;
-      transform: translateY(-1.5px);
-    }
-
-    .vasu-paper-card {
-      background: rgba(255, 255, 255, 0.78) !important;
-      backdrop-filter: blur(26px) saturate(1.45);
-      -webkit-backdrop-filter: blur(26px) saturate(1.45);
-      border-radius: 20px !important;
-      border: 1px solid rgba(255, 255, 255, 0.92) !important;
-      box-shadow:
-        0 0 0 1px rgba(12, 52, 110, 0.06),
-        inset 0 1px 0 rgba(255, 255, 255, 0.95),
-        calc(var(--sun-shadow-x) * 0.5) calc(var(--sun-shadow-y) * 0.8) 48px -14px rgba(12, 52, 110, 0.10),
-        0 2px 8px rgba(12, 52, 110, 0.04) !important;
-    }
-
-    .vasu-paper-card h3 { color: #091322 !important; }
-    .vasu-paper-card p { color: #162336 !important; }
-    .vasu-paper-card img {
-      border-radius: 12px;
-      border: 1px solid rgba(12, 52, 110, 0.08);
-      box-shadow: 0 8px 28px -10px rgba(12, 52, 110, 0.12);
-    }
-
-    .vasu-sun-group,
-    .vasu-scroll-top {
-      background: rgba(255, 255, 255, 0.72) !important;
-      backdrop-filter: blur(22px) saturate(1.7);
-      -webkit-backdrop-filter: blur(22px) saturate(1.7);
-      color: #0A1E38 !important;
-      border: 1px solid rgba(255, 255, 255, 0.92) !important;
-      box-shadow: 0 0 0 1px rgba(12, 52, 110, 0.08), 0 10px 28px -8px rgba(12, 52, 110, 0.16) !important;
-    }
-
-    .vasu-download-note,
-    .vasu-site-footer,
-    .vasu-site-footer a {
-      color: #2B3E56 !important;
-      font-weight: 500;
-    }
-
-    .is-dark-sunlight .vasu-top-brand,
-    .is-dark-sunlight .vasu-fold-title,
-    .is-dark-sunlight .vasu-paper-card h3 { color: #F4F8FF !important; }
-    .is-dark-sunlight .vasu-fold-sub,
-    .is-dark-sunlight .vasu-paper-card p { color: #DCE7F5 !important; }
-    .is-dark-sunlight .vasu-download-note,
-    .is-dark-sunlight .vasu-site-footer,
-    .is-dark-sunlight .vasu-site-footer a { color: #B4C6DF !important; }
-    .is-dark-sunlight .vasu-paper-card {
-      background: rgba(14, 24, 42, 0.66) !important;
-      border-color: rgba(168, 212, 255, 0.14) !important;
-      box-shadow: inset 0 1px 0 rgba(200, 228, 255, 0.12), 0 24px 56px -16px rgba(0, 0, 0, 0.55) !important;
-    }
-    .is-dark-sunlight .vasu-sun-group,
-    .is-dark-sunlight .vasu-scroll-top {
-      background: rgba(14, 24, 42, 0.72) !important;
-      color: #E6F0FF !important;
-      border-color: rgba(168, 212, 255, 0.18) !important;
-    }
-  </style>
   <script type="module" crossorigin src="/assets/vasu-CcU4AP_d.js"></script>
-  <script type="module" crossorigin src="/assets/sunlightBackground-BpwiOYpE.js"></script>
+  <script type="module" crossorigin src="/assets/sunlightBackground-CYLpUSMV.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/vasu-DQcoqIn1.css">
+  <link rel="stylesheet" crossorigin href="/assets/sunlightBackground-sZvPmmxa.css">
 </head>
 <body>
   <div class="vasu-stage">
@@ -224,6 +49,12 @@
     </section>
 
     <main class="vasu-pricing-stack vasu-essay">
+      <section class="vasu-paper-card">
+        <h3>Edit an hour of footage without touching the mouse.</h3>
+        <p>Press A to keep, X to reject, and ↑ / ↓ to move through an hour of footage without touching the mouse.</p>
+        <img src="/assets/reject-predicted-edits-BMYkzwgM.jpg" alt="Approve or reject predicted cuts from the keyboard." />
+      </section>
+
       <section class="vasu-paper-card">
         <h3>Fix a word once. Fix every caption.</h3>
         <p>Correct names and spellings everywhere at once.</p>

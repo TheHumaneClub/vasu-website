@@ -255,11 +255,6 @@
   border-radius: 3px;
 }
 
-.tb-word.is-spoken {
-  background: #FEF08A !important;
-  color: #091322 !important;
-}
-
 .tb-pause {
   appearance: none;
   border: none;
