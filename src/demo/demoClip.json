@@ -1,0 +1,1948 @@
+{
+  "clipTitle": "ep14-podcast-take",
+  "voiceUrl": "/audio/demo-voice.mp3",
+  "musicUrl": "/audio/demo-music.mp3",
+  "durationMs": 32554,
+  "speakers": [
+    {
+      "id": "sp1",
+      "label": "Speaker 1",
+      "named": false,
+      "suggestedName": "Rohan"
+    },
+    {
+      "id": "sp2",
+      "label": "Speaker 2",
+      "named": false,
+      "suggestedName": "Maya"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p0",
+      "speakerId": "sp1",
+      "chapter": "The rough cut",
+      "tokens": [
+        {
+          "type": "gap",
+          "id": "g0",
+          "kind": "silence",
+          "startMs": 0,
+          "endMs": 1450,
+          "durationSec": 1.4,
+          "paragraphIndex": 0
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w0",
+          "text": "Okay",
+          "startMs": 1450,
+          "endMs": 1950
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w1",
+          "text": "mic",
+          "startMs": 1950,
+          "endMs": 2190
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w2",
+          "text": "check,",
+          "startMs": 2190,
+          "endMs": 2450
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w3",
+          "text": "rolling.",
+          "startMs": 2450,
+          "endMs": 3045
+        },
+        {
+          "type": "gap",
+          "id": "g1",
+          "kind": "silence",
+          "startMs": 3085,
+          "endMs": 4265,
+          "durationSec": 1.2,
+          "paragraphIndex": 0
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w4",
+          "text": "So,",
+          "startMs": 4265,
+          "endMs": 4567
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w5",
+          "text": "um,",
+          "startMs": 4637,
+          "endMs": 4906
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w6",
+          "text": "we",
+          "startMs": 4966,
+          "endMs": 5276
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w7",
+          "text": "built",
+          "startMs": 5276,
+          "endMs": 5476
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w8",
+          "text": "Vasso",
+          "startMs": 5476,
+          "endMs": 5806,
+          "misheard": true,
+          "suggestedSpelling": "Vasu",
+          "wave": "red"
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w9",
+          "text": "because",
+          "startMs": 5806,
+          "endMs": 6346
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w10",
+          "text": "we",
+          "startMs": 6346,
+          "endMs": 6580
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w11",
+          "text": "uh,",
+          "startMs": 6625,
+          "endMs": 6705
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w12",
+          "text": "we",
+          "startMs": 6690,
+          "endMs": 6970
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w13",
+          "text": "spent",
+          "startMs": 6970,
+          "endMs": 7271
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w14",
+          "text": "like,",
+          "startMs": 7306,
+          "endMs": 7710
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w15",
+          "text": "hours",
+          "startMs": 7745,
+          "endMs": 8075
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w16",
+          "text": "trimming",
+          "startMs": 8075,
+          "endMs": 8505
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w17",
+          "text": "the",
+          "startMs": 8535,
+          "endMs": 8757
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w18",
+          "text": "the",
+          "startMs": 8811,
+          "endMs": 9041
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w19",
+          "text": "same",
+          "startMs": 9041,
+          "endMs": 9291
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w20",
+          "text": "podcast",
+          "startMs": 9291,
+          "endMs": 9801
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w21",
+          "text": "by",
+          "startMs": 9801,
+          "endMs": 10001
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 0,
+          "id": "w22",
+          "text": "hand.",
+          "startMs": 10001,
+          "endMs": 10343
+        }
+      ],
+      "startMs": 0
+    },
+    {
+      "id": "p1",
+      "speakerId": "sp2",
+      "chapter": "",
+      "tokens": [
+        {
+          "type": "gap",
+          "id": "g2",
+          "kind": "silence",
+          "startMs": 10433,
+          "endMs": 11413,
+          "durationSec": 1.0,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "gap",
+          "id": "g3",
+          "kind": "speech_without_words",
+          "startMs": 11413,
+          "endMs": 12071,
+          "durationSec": 0.7,
+          "paragraphIndex": 1
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w23",
+          "text": "Right,",
+          "startMs": 12071,
+          "endMs": 12531
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w24",
+          "text": "and",
+          "startMs": 12531,
+          "endMs": 12992
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w25",
+          "text": "honestly,",
+          "startMs": 13028,
+          "endMs": 13704
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w26",
+          "text": "nobody",
+          "startMs": 13738,
+          "endMs": 14338
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w27",
+          "text": "wants",
+          "startMs": 14338,
+          "endMs": 14418
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w28",
+          "text": "to",
+          "startMs": 14418,
+          "endMs": 14618
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w29",
+          "text": "scrub",
+          "startMs": 14618,
+          "endMs": 14908
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w30",
+          "text": "a",
+          "startMs": 14908,
+          "endMs": 15012
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w31",
+          "text": "timeline",
+          "startMs": 15012,
+          "endMs": 15498
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w32",
+          "text": "just",
+          "startMs": 15498,
+          "endMs": 15758
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w33",
+          "text": "to",
+          "startMs": 15758,
+          "endMs": 15888
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w34",
+          "text": "delete",
+          "startMs": 15888,
+          "endMs": 16358
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w35",
+          "text": "fifty",
+          "startMs": 16358,
+          "endMs": 16568
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w36",
+          "text": "ums,",
+          "startMs": 16568,
+          "endMs": 16896
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 1,
+          "id": "w37",
+          "text": "right?",
+          "startMs": 16946,
+          "endMs": 17376
+        }
+      ],
+      "startMs": 10433
+    },
+    {
+      "id": "p2",
+      "speakerId": "sp1",
+      "chapter": "Edit like a doc",
+      "tokens": [
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w38",
+          "text": "Exactly.",
+          "startMs": 17556,
+          "endMs": 18144
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w39",
+          "text": "Wait,",
+          "startMs": 18253,
+          "endMs": 18623
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w40",
+          "text": "let",
+          "startMs": 18623,
+          "endMs": 18953
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w41",
+          "text": "me",
+          "startMs": 18953,
+          "endMs": 19063
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w42",
+          "text": "restart.",
+          "startMs": 19063,
+          "endMs": 19800
+        },
+        {
+          "type": "gap",
+          "id": "g4",
+          "kind": "silence",
+          "startMs": 19850,
+          "endMs": 21130,
+          "durationSec": 1.3,
+          "paragraphIndex": 2
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w43",
+          "text": "In",
+          "startMs": 21130,
+          "endMs": 21320
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w44",
+          "text": "Vasso,",
+          "startMs": 21320,
+          "endMs": 21750,
+          "misheard": true,
+          "suggestedSpelling": "Vasu,",
+          "wave": "red"
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w45",
+          "text": "you",
+          "startMs": 21750,
+          "endMs": 22030
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w46",
+          "text": "read",
+          "startMs": 22030,
+          "endMs": 22260
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w47",
+          "text": "the",
+          "startMs": 22260,
+          "endMs": 22380
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w48",
+          "text": "words,",
+          "startMs": 22380,
+          "endMs": 22700
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w49",
+          "text": "hit",
+          "startMs": 22700,
+          "endMs": 22790
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w50",
+          "text": "delete,",
+          "startMs": 22790,
+          "endMs": 23380
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w51",
+          "text": "and",
+          "startMs": 23380,
+          "endMs": 23520
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w52",
+          "text": "the",
+          "startMs": 23520,
+          "endMs": 23820
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w53",
+          "text": "audio",
+          "startMs": 23820,
+          "endMs": 24080
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w54",
+          "text": "vanishes.",
+          "startMs": 24080,
+          "endMs": 24841
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w55",
+          "text": "Even",
+          "startMs": 25061,
+          "endMs": 25441
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w56",
+          "text": "if",
+          "startMs": 25441,
+          "endMs": 25517
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w57",
+          "text": "you",
+          "startMs": 25517,
+          "endMs": 25661
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w58",
+          "text": "accidentally",
+          "startMs": 25661,
+          "endMs": 26401
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w59",
+          "text": "say",
+          "startMs": 26401,
+          "endMs": 26531
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w60",
+          "text": "your",
+          "startMs": 26531,
+          "endMs": 26691
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w61",
+          "text": "number,",
+          "startMs": 26691,
+          "endMs": 27092
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w62",
+          "text": "555-",
+          "startMs": 27152,
+          "endMs": 28122
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w63",
+          "text": "01",
+          "startMs": 28122,
+          "endMs": 28932
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w64",
+          "text": "94,",
+          "startMs": 28932,
+          "endMs": 29548
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w65",
+          "text": "one",
+          "startMs": 29608,
+          "endMs": 29898
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w66",
+          "text": "click",
+          "startMs": 29898,
+          "endMs": 30088
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w67",
+          "text": "bleeps",
+          "startMs": 30088,
+          "endMs": 30348
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w68",
+          "text": "it.",
+          "startMs": 30348,
+          "endMs": 30654
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w69",
+          "text": "Kind",
+          "startMs": 30814,
+          "endMs": 31114
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w70",
+          "text": "of",
+          "startMs": 31114,
+          "endMs": 31269
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w71",
+          "text": "magic,",
+          "startMs": 31304,
+          "endMs": 31754
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w72",
+          "text": "isn't",
+          "startMs": 31754,
+          "endMs": 31934
+        },
+        {
+          "type": "word",
+          "paragraphIndex": 2,
+          "id": "w73",
+          "text": "it?",
+          "startMs": 31934,
+          "endMs": 32274
+        }
+      ],
+      "startMs": 17556
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "sug_dead_air",
+      "kind": "silence",
+      "op": "cut",
+      "tier": 1,
+      "status": "plan",
+      "title": "Dead air",
+      "reason": "Empty wait before speech begins.",
+      "gapId": "g0",
+      "wordIds": [],
+      "startMs": 0,
+      "endMs": 1450,
+      "isEdgeSilence": true
+    },
+    {
+      "id": "sug_slate",
+      "kind": "meta_talk",
+      "op": "cut",
+      "tier": 1,
+      "status": "plan",
+      "title": "Slate",
+      "reason": "Recording direction before the real take.",
+      "wordIds": [
+        "w0",
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "startMs": 1450,
+      "endMs": 3045
+    },
+    {
+      "id": "sug_pause_1",
+      "kind": "silence",
+      "op": "cut",
+      "tier": 1,
+      "status": "plan",
+      "title": "Long pause",
+      "reason": "Trimmed cleanly, keeping 0.2s natural breath room.",
+      "gapId": "g1",
+      "wordIds": [],
+      "startMs": 3085,
+      "endMs": 4265,
+      "isEdgeSilence": false
+    },
+    {
+      "id": "sug_t2_so",
+      "kind": "discourse",
+      "op": "cut",
+      "tier": 2,
+      "status": "hidden",
+      "title": "Starter crutch",
+      "reason": "Optional aggressive cut \u2014 discourse opener.",
+      "wordIds": [
+        "w4"
+      ],
+      "startMs": 4265,
+      "endMs": 4567
+    },
+    {
+      "id": "sug_filler_um",
+      "kind": "filler",
+      "op": "cut",
+      "tier": 1,
+      "status": "plan",
+      "title": "Filler",
+      "reason": "Empty hesitation.",
+      "wordIds": [
+        "w5"
+      ],
+      "startMs": 4637,
+      "endMs": 4906
+    },
+    {
+      "id": "sug_filler_uh",
+      "kind": "filler",
+      "op": "cut",
+      "tier": 1,
+      "status": "plan",
+      "title": "Filler",
+      "reason": "Empty hesitation (creates a repeated word across the cut).",
+      "wordIds": [
+        "w11"
+      ],
+      "startMs": 6625,
+      "endMs": 6705
+    },
+    {
+      "id": "sug_filler_like",
+      "kind": "filler_like",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Filler \"like\"",
+      "reason": "Unnecessary filler; real comparisons stay intact.",
+      "wordIds": [
+        "w14"
+      ],
+      "startMs": 7306,
+      "endMs": 7710
+    },
+    {
+      "id": "sug_stutter_the",
+      "kind": "repeated_token",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Stutter",
+      "reason": "Accidental repeated word.",
+      "wordIds": [
+        "w17"
+      ],
+      "startMs": 8535,
+      "endMs": 8757
+    },
+    {
+      "id": "sug_pause_2",
+      "kind": "silence",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Long pause",
+      "reason": "Trimmed while keeping natural speaker breath room.",
+      "gapId": "g2",
+      "wordIds": [],
+      "startMs": 10433,
+      "endMs": 11413,
+      "isEdgeSilence": false
+    },
+    {
+      "id": "sug_t2_honestly",
+      "kind": "hedge",
+      "op": "cut",
+      "tier": 2,
+      "status": "hidden",
+      "title": "Hedge",
+      "reason": "Optional aggressive cut \u2014 empty softener.",
+      "wordIds": [
+        "w25"
+      ],
+      "startMs": 13028,
+      "endMs": 13704
+    },
+    {
+      "id": "sug_t2_right",
+      "kind": "tag_question",
+      "op": "cut",
+      "tier": 2,
+      "status": "hidden",
+      "title": "Tag question",
+      "reason": "Optional aggressive cut \u2014 trailing filler tag.",
+      "wordIds": [
+        "w37"
+      ],
+      "startMs": 16946,
+      "endMs": 17376
+    },
+    {
+      "id": "sug_retake",
+      "kind": "retake",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Retake",
+      "reason": "Abandoned attempt before the clean line.",
+      "wordIds": [
+        "w39",
+        "w40",
+        "w41",
+        "w42"
+      ],
+      "startMs": 18253,
+      "endMs": 19800
+    },
+    {
+      "id": "sug_pause_3",
+      "kind": "silence",
+      "op": "cut",
+      "tier": 1,
+      "status": "open",
+      "title": "Long pause",
+      "reason": "Empty wait before the retake.",
+      "gapId": "g4",
+      "wordIds": [],
+      "startMs": 19850,
+      "endMs": 21130,
+      "isEdgeSilence": false
+    },
+    {
+      "id": "sug_bleep_phone",
+      "kind": "private_contact",
+      "op": "bleep",
+      "tier": 1,
+      "status": "open",
+      "title": "Private number",
+      "reason": "Cover spoken contact detail with a clean bleep tone.",
+      "wordIds": [
+        "w62",
+        "w63",
+        "w64"
+      ],
+      "startMs": 27152,
+      "endMs": 29548
+    },
+    {
+      "id": "sug_t2_kind_of",
+      "kind": "hedge",
+      "op": "cut",
+      "tier": 2,
+      "status": "hidden",
+      "title": "Hedge",
+      "reason": "Optional aggressive cut \u2014 empty softener.",
+      "wordIds": [
+        "w69",
+        "w70"
+      ],
+      "startMs": 30814,
+      "endMs": 31269
+    }
+  ],
+  "speechGuard": {
+    "id": "guard_g3",
+    "kind": "preserved_voice_in_silence",
+    "badge": "Voice kept",
+    "title": "Voice kept in pause",
+    "detail": "Vasu skipped cutting this pause because a quiet voice was heard.",
+    "startMs": 11413,
+    "endMs": 12071,
+    "wordIds": []
+  },
+  "waveformPeaks": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.785,
+    0.683,
+    0.788,
+    0.891,
+    0.193,
+    0.758,
+    0.032,
+    0.001,
+    0.34,
+    0.709,
+    0.604,
+    0.253,
+    0.032,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.282,
+    0.563,
+    0.221,
+    0.936,
+    0.493,
+    0.156,
+    0.521,
+    0.581,
+    0.777,
+    0.356,
+    0.872,
+    0.495,
+    0.443,
+    0.655,
+    0.873,
+    0.239,
+    0.359,
+    0.076,
+    0.61,
+    0.483,
+    0.791,
+    0.739,
+    0.134,
+    0.966,
+    0.908,
+    0.018,
+    0.833,
+    0.835,
+    0.263,
+    0.753,
+    0.596,
+    0.105,
+    0.354,
+    0.158,
+    0.72,
+    0.648,
+    0.668,
+    0.815,
+    0.853,
+    0.901,
+    0.832,
+    0.41,
+    0.427,
+    0.874,
+    0.21,
+    0.048,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.37,
+    0.302,
+    0.026,
+    0.001,
+    0.585,
+    0.563,
+    0.162,
+    0.002,
+    0.435,
+    0.305,
+    0.201,
+    0.687,
+    0.426,
+    0.236,
+    0.359,
+    0.265,
+    0.581,
+    0.693,
+    0.633,
+    0.543,
+    0.5,
+    0.276,
+    0.186,
+    0.563,
+    0.422,
+    0.651,
+    0.599,
+    0.595,
+    0.393,
+    0.472,
+    0.459,
+    0.362,
+    0.329,
+    0.395,
+    0.321,
+    0.3,
+    0.335,
+    0.395,
+    0.281,
+    0.15,
+    0.611,
+    0.494,
+    0.044,
+    0.01,
+    0.59,
+    0.871,
+    0.927,
+    0.412,
+    0.267,
+    0.142,
+    0.848,
+    0.562,
+    0.002,
+    0.361,
+    0.897,
+    0.43,
+    0.454,
+    0.474,
+    0.773,
+    0.895,
+    0.169,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.499,
+    0.599,
+    0.965,
+    0.88,
+    0.466,
+    0.172,
+    0.514,
+    0.579,
+    0.565,
+    0.657,
+    0.737,
+    0.374,
+    0.03,
+    0.725,
+    0.766,
+    0.673,
+    0.367,
+    0.051,
+    0.001,
+    0.829,
+    0.656,
+    0.764,
+    0.747,
+    0.684,
+    0.853,
+    0.53,
+    0.565,
+    0.141,
+    0.011,
+    0.302,
+    0.621,
+    0.583,
+    0.496,
+    0.625,
+    0.874,
+    0.471,
+    0.777,
+    0.506,
+    0.421,
+    0.579,
+    0.551,
+    0.704,
+    0.713,
+    0.742,
+    0.499,
+    0.871,
+    0.911,
+    0.768,
+    0.844,
+    0.242,
+    0.894,
+    0.492,
+    0.021,
+    0.162,
+    0.548,
+    0.601,
+    0.587,
+    0.848,
+    0.839,
+    0.736,
+    0.231,
+    0.681,
+    0.257,
+    0.43,
+    0.96,
+    0.372,
+    0.646,
+    0.425,
+    0.476,
+    0.639,
+    0.173,
+    0.001,
+    0.96,
+    0.741,
+    0.328,
+    0.202,
+    0.964,
+    0.76,
+    0.59,
+    0.678,
+    0.653,
+    0.607,
+    0.496,
+    0.001,
+    0.001
+  ],
+  "waveformBodies": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.213,
+    0.291,
+    0.352,
+    0.366,
+    0.059,
+    0.317,
+    0.007,
+    0.0,
+    0.14,
+    0.423,
+    0.328,
+    0.073,
+    0.011,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.076,
+    0.277,
+    0.062,
+    0.403,
+    0.144,
+    0.043,
+    0.282,
+    0.324,
+    0.449,
+    0.151,
+    0.406,
+    0.137,
+    0.24,
+    0.225,
+    0.435,
+    0.129,
+    0.172,
+    0.021,
+    0.251,
+    0.272,
+    0.25,
+    0.283,
+    0.029,
+    0.354,
+    0.271,
+    0.007,
+    0.349,
+    0.382,
+    0.099,
+    0.393,
+    0.227,
+    0.027,
+    0.133,
+    0.042,
+    0.305,
+    0.251,
+    0.367,
+    0.217,
+    0.371,
+    0.352,
+    0.28,
+    0.168,
+    0.251,
+    0.318,
+    0.089,
+    0.009,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.184,
+    0.132,
+    0.01,
+    0.001,
+    0.314,
+    0.258,
+    0.036,
+    0.0,
+    0.284,
+    0.241,
+    0.089,
+    0.302,
+    0.294,
+    0.073,
+    0.31,
+    0.135,
+    0.333,
+    0.417,
+    0.357,
+    0.345,
+    0.242,
+    0.14,
+    0.072,
+    0.311,
+    0.253,
+    0.212,
+    0.296,
+    0.33,
+    0.312,
+    0.229,
+    0.187,
+    0.165,
+    0.217,
+    0.245,
+    0.135,
+    0.143,
+    0.211,
+    0.219,
+    0.208,
+    0.037,
+    0.324,
+    0.212,
+    0.017,
+    0.002,
+    0.226,
+    0.257,
+    0.385,
+    0.21,
+    0.098,
+    0.064,
+    0.44,
+    0.258,
+    0.0,
+    0.175,
+    0.381,
+    0.189,
+    0.312,
+    0.266,
+    0.164,
+    0.318,
+    0.029,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.104,
+    0.314,
+    0.43,
+    0.244,
+    0.327,
+    0.098,
+    0.354,
+    0.343,
+    0.294,
+    0.29,
+    0.416,
+    0.119,
+    0.005,
+    0.295,
+    0.282,
+    0.317,
+    0.236,
+    0.007,
+    0.0,
+    0.283,
+    0.308,
+    0.39,
+    0.302,
+    0.412,
+    0.341,
+    0.225,
+    0.208,
+    0.069,
+    0.002,
+    0.088,
+    0.362,
+    0.349,
+    0.28,
+    0.349,
+    0.345,
+    0.135,
+    0.363,
+    0.193,
+    0.287,
+    0.227,
+    0.371,
+    0.404,
+    0.32,
+    0.265,
+    0.086,
+    0.266,
+    0.387,
+    0.126,
+    0.382,
+    0.048,
+    0.426,
+    0.214,
+    0.004,
+    0.047,
+    0.199,
+    0.438,
+    0.329,
+    0.372,
+    0.339,
+    0.301,
+    0.077,
+    0.344,
+    0.06,
+    0.134,
+    0.456,
+    0.164,
+    0.417,
+    0.214,
+    0.298,
+    0.198,
+    0.029,
+    0.001,
+    0.325,
+    0.343,
+    0.152,
+    0.049,
+    0.348,
+    0.315,
+    0.145,
+    0.259,
+    0.297,
+    0.269,
+    0.158,
+    0.001,
+    0.001
+  ],
+  "lufsCurve": [
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -35.3,
+    -27.6,
+    -19.4,
+    -17.9,
+    -22.5,
+    -22.8,
+    -31.1,
+    -34.1,
+    -36.5,
+    -27.7,
+    -19.7,
+    -21.6,
+    -30.4,
+    -38.4,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -38.2,
+    -30.7,
+    -27.6,
+    -22.7,
+    -24.6,
+    -25.7,
+    -26.7,
+    -24.4,
+    -17.6,
+    -19.4,
+    -18.7,
+    -22.2,
+    -20.8,
+    -22.5,
+    -19.2,
+    -21.0,
+    -21.8,
+    -30.5,
+    -28.6,
+    -27.3,
+    -20.1,
+    -19.8,
+    -26.2,
+    -25.2,
+    -25.4,
+    -26.4,
+    -26.4,
+    -25.4,
+    -20.9,
+    -20.5,
+    -22.0,
+    -25.9,
+    -29.0,
+    -33.9,
+    -26.8,
+    -25.0,
+    -18.7,
+    -19.6,
+    -18.5,
+    -18.7,
+    -17.9,
+    -20.2,
+    -21.2,
+    -20.8,
+    -22.7,
+    -29.9,
+    -37.8,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -35.7,
+    -30.3,
+    -30.3,
+    -36.6,
+    -34.1,
+    -26.8,
+    -25.3,
+    -33.1,
+    -32.9,
+    -27.3,
+    -23.1,
+    -22.9,
+    -22.4,
+    -22.9,
+    -22.9,
+    -25.1,
+    -20.7,
+    -19.9,
+    -17.0,
+    -16.9,
+    -18.5,
+    -21.2,
+    -25.8,
+    -25.0,
+    -23.3,
+    -20.2,
+    -20.3,
+    -19.6,
+    -18.5,
+    -19.2,
+    -20.9,
+    -22.7,
+    -22.8,
+    -22.1,
+    -22.6,
+    -23.9,
+    -24.3,
+    -22.9,
+    -21.8,
+    -26.8,
+    -25.7,
+    -25.6,
+    -27.3,
+    -35.3,
+    -35.1,
+    -27.8,
+    -19.3,
+    -19.5,
+    -22.3,
+    -27.5,
+    -25.4,
+    -22.6,
+    -25.9,
+    -28.5,
+    -27.4,
+    -21.0,
+    -19.3,
+    -20.4,
+    -20.8,
+    -20.7,
+    -27.1,
+    -33.1,
+    -41.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -42.0,
+    -37.3,
+    -29.5,
+    -20.7,
+    -18.2,
+    -18.1,
+    -22.4,
+    -21.3,
+    -21.2,
+    -18.0,
+    -18.6,
+    -18.0,
+    -20.6,
+    -28.3,
+    -29.2,
+    -26.8,
+    -18.9,
+    -19.5,
+    -27.1,
+    -35.0,
+    -34.4,
+    -26.6,
+    -18.1,
+    -18.0,
+    -17.1,
+    -17.5,
+    -18.3,
+    -20.3,
+    -24.9,
+    -31.8,
+    -34.3,
+    -29.6,
+    -21.4,
+    -18.0,
+    -18.1,
+    -18.2,
+    -20.3,
+    -20.1,
+    -21.8,
+    -19.7,
+    -21.0,
+    -19.1,
+    -18.1,
+    -17.1,
+    -18.1,
+    -22.6,
+    -23.1,
+    -22.0,
+    -20.9,
+    -19.9,
+    -25.9,
+    -22.4,
+    -24.1,
+    -26.5,
+    -32.9,
+    -33.1,
+    -24.3,
+    -18.6,
+    -16.8,
+    -17.6,
+    -17.8,
+    -22.4,
+    -22.4,
+    -27.0,
+    -25.4,
+    -24.6,
+    -21.7,
+    -18.4,
+    -20.6,
+    -18.9,
+    -21.0,
+    -26.8,
+    -34.5,
+    -33.0,
+    -25.9,
+    -20.1,
+    -25.6,
+    -25.6,
+    -23.5,
+    -20.3,
+    -21.2,
+    -21.4,
+    -19.6,
+    -21.0,
+    -28.7,
+    -36.1,
+    -42.0
+  ],
+  "speechSpans": [
+    [
+      1450,
+      1950
+    ],
+    [
+      1950,
+      2190
+    ],
+    [
+      2190,
+      2450
+    ],
+    [
+      2450,
+      3045
+    ],
+    [
+      4265,
+      4567
+    ],
+    [
+      4637,
+      4906
+    ],
+    [
+      4966,
+      5276
+    ],
+    [
+      5276,
+      5476
+    ],
+    [
+      5476,
+      5806
+    ],
+    [
+      5806,
+      6346
+    ],
+    [
+      6346,
+      6580
+    ],
+    [
+      6625,
+      6705
+    ],
+    [
+      6690,
+      6970
+    ],
+    [
+      6970,
+      7271
+    ],
+    [
+      7306,
+      7710
+    ],
+    [
+      7745,
+      8075
+    ],
+    [
+      8075,
+      8505
+    ],
+    [
+      8535,
+      8757
+    ],
+    [
+      8811,
+      9041
+    ],
+    [
+      9041,
+      9291
+    ],
+    [
+      9291,
+      9801
+    ],
+    [
+      9801,
+      10001
+    ],
+    [
+      10001,
+      10343
+    ],
+    [
+      11413,
+      12071
+    ],
+    [
+      12071,
+      12531
+    ],
+    [
+      12531,
+      12992
+    ],
+    [
+      13028,
+      13704
+    ],
+    [
+      13738,
+      14338
+    ],
+    [
+      14338,
+      14418
+    ],
+    [
+      14418,
+      14618
+    ],
+    [
+      14618,
+      14908
+    ],
+    [
+      14908,
+      15012
+    ],
+    [
+      15012,
+      15498
+    ],
+    [
+      15498,
+      15758
+    ],
+    [
+      15758,
+      15888
+    ],
+    [
+      15888,
+      16358
+    ],
+    [
+      16358,
+      16568
+    ],
+    [
+      16568,
+      16896
+    ],
+    [
+      16946,
+      17376
+    ],
+    [
+      17556,
+      18144
+    ],
+    [
+      18253,
+      18623
+    ],
+    [
+      18623,
+      18953
+    ],
+    [
+      18953,
+      19063
+    ],
+    [
+      19063,
+      19800
+    ],
+    [
+      21130,
+      21320
+    ],
+    [
+      21320,
+      21750
+    ],
+    [
+      21750,
+      22030
+    ],
+    [
+      22030,
+      22260
+    ],
+    [
+      22260,
+      22380
+    ],
+    [
+      22380,
+      22700
+    ],
+    [
+      22700,
+      22790
+    ],
+    [
+      22790,
+      23380
+    ],
+    [
+      23380,
+      23520
+    ],
+    [
+      23520,
+      23820
+    ],
+    [
+      23820,
+      24080
+    ],
+    [
+      24080,
+      24841
+    ],
+    [
+      25061,
+      25441
+    ],
+    [
+      25441,
+      25517
+    ],
+    [
+      25517,
+      25661
+    ],
+    [
+      25661,
+      26401
+    ],
+    [
+      26401,
+      26531
+    ],
+    [
+      26531,
+      26691
+    ],
+    [
+      26691,
+      27092
+    ],
+    [
+      27152,
+      28122
+    ],
+    [
+      28122,
+      28932
+    ],
+    [
+      28932,
+      29548
+    ],
+    [
+      29608,
+      29898
+    ],
+    [
+      29898,
+      30088
+    ],
+    [
+      30088,
+      30348
+    ],
+    [
+      30348,
+      30654
+    ],
+    [
+      30814,
+      31114
+    ],
+    [
+      31114,
+      31269
+    ],
+    [
+      31304,
+      31754
+    ],
+    [
+      31754,
+      31934
+    ],
+    [
+      31934,
+      32274
+    ]
+  ]
+}
